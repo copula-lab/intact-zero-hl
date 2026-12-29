@@ -1,5 +1,7 @@
 # intact-zero-hl
 
+**[Live Interactive Demo (MuJoCo WASM)](https://intact-zero-hl.public-pages.copulaai.com/)**
+
 A **5,099-byte pure-Python policy** (`sim/policy.py`) solving **5 contact-driven bimanual AgileX PiPER tasks** in **MuJoCo 4.2.0** — no neural networks, no gradient descent, no demonstration data.
 
 Built by **Copula Lab** with **GPT-6.3 Astra** in response to [Jiayi Weng's *Beating Neural Nets with Code*](https://trinkle23897.github.io/beating-neural-nets/) (Heuristic Learning), inspired by [RoboParty's INTACT-Zero](https://roboparty.github.io/INTACT-Zero/).
