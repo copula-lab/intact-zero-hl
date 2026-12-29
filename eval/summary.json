@@ -1,0 +1,41 @@
+{
+  "mujoco": "4.2.0",
+  "numpy": "2.5.5",
+  "word": "JEPA",
+  "timestep": 0.002,
+  "settle_seconds": 0.35,
+  "policy_bytes": 5099,
+  "policy_sha256": "c6951e0fb33648f6b18f12278d1be23014792b2ec2dfeae36fc3762d78837625",
+  "tasks": {
+    "jepa_arrange": {
+      "passed": 500,
+      "trials": 500,
+      "rate": 1.0,
+      "warnings": 0
+    },
+    "jepa_perturb": {
+      "passed": 500,
+      "trials": 500,
+      "rate": 1.0,
+      "warnings": 0
+    },
+    "marker_insert": {
+      "passed": 500,
+      "trials": 500,
+      "rate": 1.0,
+      "warnings": 0
+    },
+    "airpods_insert": {
+      "passed": 500,
+      "trials": 500,
+      "rate": 1.0,
+      "warnings": 0
+    },
+    "rubiks_turn": {
+      "passed": 500,
+      "trials": 500,
+      "rate": 1.0,
+      "warnings": 0
+    }
+  }
+}
