@@ -1,0 +1,12 @@
+{
+  "name": "copula-six-face-experiment",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test-solve.mjs",
+    "demo": "node run-cube.mjs"
+  },
+  "dependencies": {
+    "mujoco-js": "0.0.7"
+  }
+}

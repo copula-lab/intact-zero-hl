@@ -49,16 +49,15 @@ class Policy:
             s.queue.append((phase,n,np.array(q),f))
         if s.task=='r':
             s.arm=slice(None)
-            def pair(t=0):
-                return [ik(s.b[i],[-.016,.021][i],0,.17,-t*i,True,.219) for i in range(2)]
+            x,y,z=p[0]
+            def pair(t=0,dx=(-.016,.021)):
+                return [ik(b,x+dx[i],y,z,-t*i,True,.219) for i,b in enumerate(s.b)]
+            go('align',180,pair(0,(-.1,.1)))
             go('approach',280,pair())
             go('grasp',160,pair(),0)
-            go('turn',600,pair(1.61),0)
+            go('turn',680,pair(1.61),0)
             go('release',190,pair(1.61))
-            q=s.home.copy()
-            q[:,1:5]=np.array(ik(s.b[0],-.10,0,.17,0,True,.219)[1:5])
-            q[1,5]=-1.61
-            go('retract',240,q)
+            go('retract',240,pair(1.61,(-.1,.1)))
             go('return',300,s.home)
             s.i=0
             return
