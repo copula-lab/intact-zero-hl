@@ -1,0 +1,39 @@
+{
+  "mujoco": "4.2.0",
+  "numpy": "2.5.5",
+  "radius_mm": 5.0,
+  "policy_bytes": 5081,
+  "policy_sha256": "d2decf8e18c39ab21b444bcec97fbffa058d0111e15ff7cd9e7d589793a0e754",
+  "tasks": {
+    "jepa_arrange": {
+      "passed": 500,
+      "trials": 500,
+      "rate": 1.0,
+      "warnings": 0
+    },
+    "jepa_perturb": {
+      "passed": 500,
+      "trials": 500,
+      "rate": 1.0,
+      "warnings": 0
+    },
+    "marker_insert": {
+      "passed": 500,
+      "trials": 500,
+      "rate": 1.0,
+      "warnings": 0
+    },
+    "airpods_insert": {
+      "passed": 500,
+      "trials": 500,
+      "rate": 1.0,
+      "warnings": 0
+    },
+    "rubiks_turn": {
+      "passed": 500,
+      "trials": 500,
+      "rate": 1.0,
+      "warnings": 0
+    }
+  }
+}

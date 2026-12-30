@@ -5,7 +5,6 @@ import numpy as np
 
 
 def ik(base,x,y,z,yaw=0,h=False,reach=.214):
-    # Two-link triangle after tool and lateral offsets.
     X,Y,Z,A=base
     x-=X
     y-=Y
@@ -55,6 +54,9 @@ class Policy:
             go('align',180,pair(0,(-.1,.1)))
             go('approach',280,pair())
             go('grasp',160,pair(),0)
+            # Share the error between grip stability and final placement.
+            x,y,z=(p[0]+s.g[0])/2
+            go('center',220,pair(),0)
             go('turn',680,pair(1.61),0)
             go('release',190,pair(1.61))
             go('retract',240,pair(1.61,(-.1,.1)))
@@ -141,7 +143,6 @@ class Policy:
             s.f[s.arm]=f
             if not s.n: s.queue.pop(0)
         else: s.phase='done'
-        # PD correction plus velocity feedforward through stock position gains.
         a=q[:16].reshape(2,8)[:,:6]
         w=v[:16].reshape(2,8)[:,:6]
         u=(s.q-old)*500

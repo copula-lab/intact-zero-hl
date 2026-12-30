@@ -1,0 +1,2002 @@
+[
+  {
+    "seed": 217789319714092,
+    "xy_mm": [
+      -0.10243674377449963,
+      -4.998950561220313
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 203272153215242,
+    "xy_mm": [
+      4.748372872121943,
+      1.5661912614034115
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 264236606087738,
+    "xy_mm": [
+      4.738704318251522,
+      -1.5952057497966754
+    ],
+    "v1": "not settled",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 114298170597116,
+    "xy_mm": [
+      3.0043994267898637,
+      3.9966966465200655
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 86909442218096,
+    "xy_mm": [
+      0.4553746497722732,
+      4.979220212879199
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 113239712679070,
+    "xy_mm": [
+      4.954151159802143,
+      0.6755636800710105
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 266017313962892,
+    "xy_mm": [
+      3.576622966856839,
+      -3.4939616702179466
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 242764432548571,
+    "xy_mm": [
+      1.443378252472348,
+      -4.787134761032937
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 25264940812162,
+    "xy_mm": [
+      4.794405892975597,
+      -1.4190391585156725
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 220271825104491,
+    "xy_mm": [
+      3.3285402046773886,
+      3.7310615253364836
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 221043392863749,
+    "xy_mm": [
+      -0.8487908523926271,
+      -4.927428750260586
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 88182415190688,
+    "xy_mm": [
+      -4.95441422909863,
+      -0.6736316846059359
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 229083043846041,
+    "xy_mm": [
+      -3.503898687425547,
+      -3.5668885584298153
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 249336372724841,
+    "xy_mm": [
+      -0.8042286774283636,
+      -4.93489779371385
+    ],
+    "v1": "not settled",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 208065833889349,
+    "xy_mm": [
+      1.1082134332148021,
+      4.875639751503618
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 135914197929659,
+    "xy_mm": [
+      -0.8687567441658383,
+      4.923947777897972
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 104840836932489,
+    "xy_mm": [
+      3.2550039347752078,
+      3.795385274856548
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 7953215634455,
+    "xy_mm": [
+      -0.8710464885561041,
+      -4.923543237829245
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 44755931369368,
+    "xy_mm": [
+      4.330115226328442,
+      -2.500020425260278
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 179385191963578,
+    "xy_mm": [
+      1.4344958796339404,
+      4.789803917835599
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 226518445652677,
+    "xy_mm": [
+      0.2700073097650528,
+      -4.992704282517987
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 103126843647798,
+    "xy_mm": [
+      -0.1559499089147268,
+      4.997567370822477
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 22536655246683,
+    "xy_mm": [
+      -3.6634466777370522,
+      3.402816251192144
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 265516553155457,
+    "xy_mm": [
+      -0.7038112025541479,
+      -4.9502171458592885
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 93274951783776,
+    "xy_mm": [
+      4.939715233588861,
+      0.774088761738692
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 78557044594245,
+    "xy_mm": [
+      -4.422584375831675,
+      -2.3325409832732964
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 78065698345452,
+    "xy_mm": [
+      -3.5437202357297384,
+      -3.527328577107549
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 90855260708978,
+    "xy_mm": [
+      -4.302056653727704,
+      -2.548000892487518
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 137008212742951,
+    "xy_mm": [
+      4.875911505616728,
+      1.1070171585817492
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 83408223538152,
+    "xy_mm": [
+      -4.6506975754778,
+      -1.83603160687525
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 21723889217770,
+    "xy_mm": [
+      -4.489396983386987,
+      2.2012075607620067
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 157481660200340,
+    "xy_mm": [
+      1.6979707825360801,
+      -4.702860323425926
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 87418677785825,
+    "xy_mm": [
+      -4.552597892258932,
+      -2.0673297829324513
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 117011163318199,
+    "xy_mm": [
+      4.567715473592525,
+      -2.033709751243627
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 151153941157728,
+    "xy_mm": [
+      -4.632829713849943,
+      -1.8806618097013237
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 148204244900082,
+    "xy_mm": [
+      -4.993911770793388,
+      -0.24666824994564468
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 158480725492823,
+    "xy_mm": [
+      -3.054951132136953,
+      3.958190695286819
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 41658693339104,
+    "xy_mm": [
+      -3.7146991530397817,
+      -3.346791030585198
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 53088459759748,
+    "xy_mm": [
+      2.454634965978742,
+      4.356003579405616
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 29036756872232,
+    "xy_mm": [
+      3.0362344954969545,
+      -3.9725659325370994
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 271014751310508,
+    "xy_mm": [
+      4.668146514521522,
+      1.791202980948994
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 255693686678228,
+    "xy_mm": [
+      -4.212030206885711,
+      -2.694216312080809
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 89976643619726,
+    "xy_mm": [
+      -3.1517603038896844,
+      -3.8815469837199195
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 141546009290996,
+    "xy_mm": [
+      -1.1650698087089342,
+      4.862366948394056
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 207640563142299,
+    "xy_mm": [
+      -2.2316891303495896,
+      4.474322700194913
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 90189751667307,
+    "xy_mm": [
+      4.924359489605748,
+      -0.8664200004211671
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 215556724275882,
+    "xy_mm": [
+      1.3621427969530364,
+      -4.810880065092972
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 101032832661655,
+    "xy_mm": [
+      -4.457362660353695,
+      -2.2653737250362522
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 121514978904455,
+    "xy_mm": [
+      -4.951032310975047,
+      -0.6980537627440219
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 98679282560625,
+    "xy_mm": [
+      4.932226818713007,
+      0.8204502475885846
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 241044175500590,
+    "xy_mm": [
+      -4.672803866201643,
+      -1.7790177143612083
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 10607058692800,
+    "xy_mm": [
+      3.802200124843207,
+      3.247040839078299
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 268490813342563,
+    "xy_mm": [
+      0.6370707136661214,
+      4.959248018176641
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 28644294060901,
+    "xy_mm": [
+      4.19514758068359,
+      -2.7204295205508684
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 179346662201332,
+    "xy_mm": [
+      -4.480586272329431,
+      -2.2190868969495217
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 237319972140229,
+    "xy_mm": [
+      -4.502914758519197,
+      -2.1734209618732394
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 233587590414338,
+    "xy_mm": [
+      -2.623492924670681,
+      4.256440399465601
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 131991267296648,
+    "xy_mm": [
+      1.0092911680486416,
+      -4.8970737525688754
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 168827500671197,
+    "xy_mm": [
+      3.053299763406279,
+      3.9594646803303046
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 89180545384969,
+    "xy_mm": [
+      -0.25562781833765313,
+      4.993461166214466
+    ],
+    "v1": "not settled",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 145480661034830,
+    "xy_mm": [
+      4.948802032473271,
+      0.7136935220305828
+    ],
+    "v1": "not settled",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 73482215012275,
+    "xy_mm": [
+      -4.382337683801173,
+      2.407304805199412
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 89914581855863,
+    "xy_mm": [
+      4.598993609843075,
+      1.961952541888453
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 154733347178096,
+    "xy_mm": [
+      4.999958371006161,
+      -0.020403142047533913
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 185199328364331,
+    "xy_mm": [
+      2.688684315721793,
+      4.215563621912452
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 274703441149633,
+    "xy_mm": [
+      -3.5119223636590364,
+      3.5589888046510527
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 133454370685774,
+    "xy_mm": [
+      3.3746630937546285,
+      -3.6893968346669404
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 136423613399668,
+    "xy_mm": [
+      3.5068044883909226,
+      -3.564031745116937
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 7781887105441,
+    "xy_mm": [
+      4.32995862908326,
+      2.5002916370750476
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 276001256039642,
+    "xy_mm": [
+      3.2841616890272234,
+      3.7701832847125423
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 55321991656644,
+    "xy_mm": [
+      -1.8732101375300758,
+      -4.635847687387341
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 160331088225904,
+    "xy_mm": [
+      3.028873122693266,
+      3.9781814446586443
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 14702132710544,
+    "xy_mm": [
+      2.370903975062693,
+      -4.4021374741177635
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 278070211117390,
+    "xy_mm": [
+      -1.8552835280236055,
+      4.643051047602674
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 206474680061100,
+    "xy_mm": [
+      -4.367070626318668,
+      2.4348909923741306
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 121746348574294,
+    "xy_mm": [
+      4.741588659846736,
+      -1.5866117927246213
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 26127130156873,
+    "xy_mm": [
+      -2.782190183490595,
+      4.154445544580957
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 153641020431988,
+    "xy_mm": [
+      -2.755558778875431,
+      4.172157213739979
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 39224057123264,
+    "xy_mm": [
+      -3.7430887495225544,
+      3.31500929307863
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 114646281699501,
+    "xy_mm": [
+      -3.0323650374920557,
+      -3.9755203784405135
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 21389166716205,
+    "xy_mm": [
+      -0.11455878633974384,
+      -4.9986874561701065
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 57576093644908,
+    "xy_mm": [
+      4.210102539804013,
+      -2.6972275774090324
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 85178731136459,
+    "xy_mm": [
+      -0.7975623558938123,
+      -4.935979567265358
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 145570989811798,
+    "xy_mm": [
+      -2.2379978083512917,
+      4.471170518982117
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 17838806320574,
+    "xy_mm": [
+      -2.1897701657041493,
+      -4.494986832171149
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 147114214378590,
+    "xy_mm": [
+      -4.625253993187192,
+      1.8992170751406843
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 42338809798583,
+    "xy_mm": [
+      -4.369607860277353,
+      -2.430334780930886
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 64995488041678,
+    "xy_mm": [
+      4.698092143625166,
+      -1.7111195779393946
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 262589658735796,
+    "xy_mm": [
+      1.4713611482990192,
+      4.778608204412263
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 251956457955349,
+    "xy_mm": [
+      2.263923119975707,
+      4.458099607101602
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 188867280984494,
+    "xy_mm": [
+      -3.8966709537658417,
+      3.133042527333072
+    ],
+    "v1": "unstable base",
+    "v2": "right layer not restored",
+    "v3": "pass"
+  },
+  {
+    "seed": 77655705356554,
+    "xy_mm": [
+      -0.5352650475221291,
+      4.971266571901082
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 212206985688082,
+    "xy_mm": [
+      3.4345658544413387,
+      3.6336974821118
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 275128255345493,
+    "xy_mm": [
+      -0.025610734157801327,
+      4.999934408599367
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 18661973472822,
+    "xy_mm": [
+      -3.4507552447698586,
+      -3.6183267183455547
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 109018165321008,
+    "xy_mm": [
+      -4.980337965386577,
+      0.4429827880731815
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 104059691681564,
+    "xy_mm": [
+      4.999919080628899,
+      -0.028446215267762587
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 29069055302928,
+    "xy_mm": [
+      -2.360340306228422,
+      -4.407810526643984
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 108280576689022,
+    "xy_mm": [
+      -2.139485246847484,
+      4.519137404253378
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 188611886859280,
+    "xy_mm": [
+      4.782203870683268,
+      1.4596321931301637
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 155666569359326,
+    "xy_mm": [
+      0.825951280695384,
+      4.931308597311434
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 215099767580070,
+    "xy_mm": [
+      -4.556105782730852,
+      2.0595873607512964
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 79751944248156,
+    "xy_mm": [
+      4.980056918536905,
+      -0.4461312454118254
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 171287099494651,
+    "xy_mm": [
+      3.0140619706702876,
+      -3.989414798809362
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 263716937864741,
+    "xy_mm": [
+      4.841027253085371,
+      -1.2507818094634682
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 274223553022163,
+    "xy_mm": [
+      -4.013820596391148,
+      2.981483560240809
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 261572494844573,
+    "xy_mm": [
+      -4.23989321368907,
+      -2.6501519836630822
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 40273818321148,
+    "xy_mm": [
+      2.0274522034435383,
+      -4.570496424104491
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 131857551245925,
+    "xy_mm": [
+      0.4724909529706466,
+      4.977625166619207
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 167208989311382,
+    "xy_mm": [
+      0.343983206167407,
+      -4.988153521482151
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 192782119658730,
+    "xy_mm": [
+      1.2385278162847966,
+      4.844176797794318
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 140672823335104,
+    "xy_mm": [
+      1.1295963285498094,
+      4.870730143882619
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 220370780842239,
+    "xy_mm": [
+      -4.551708277628446,
+      -2.069287741076306
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 226271712088427,
+    "xy_mm": [
+      0.22961949329467293,
+      -4.994724705957186
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 102003915070558,
+    "xy_mm": [
+      1.8913912430087838,
+      4.628459696904542
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 93034703965430,
+    "xy_mm": [
+      1.764966841311892,
+      -4.6781291184692115
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 153186440156345,
+    "xy_mm": [
+      2.1034054553677777,
+      -4.536042933034151
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 67306286919867,
+    "xy_mm": [
+      -2.638894663242144,
+      4.246908870733176
+    ],
+    "v1": "right layer not restored",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 233781077492595,
+    "xy_mm": [
+      3.225531872231459,
+      -3.8204638646660456
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 27716937021298,
+    "xy_mm": [
+      2.664423902104574,
+      4.2309390529637545
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 142560193512331,
+    "xy_mm": [
+      2.2874011530852076,
+      -4.446098960309415
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 32798591464146,
+    "xy_mm": [
+      -4.7092139769914345,
+      -1.6802689424340735
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 236884583449309,
+    "xy_mm": [
+      2.8503130068172418,
+      -4.108006300283442
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 177378128895835,
+    "xy_mm": [
+      -4.969431129375563,
+      0.5520455147839884
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 154056532705841,
+    "xy_mm": [
+      -0.2706250553936775,
+      -4.992670836275226
+    ],
+    "v1": "not settled",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 148478410078066,
+    "xy_mm": [
+      3.689961600345927,
+      3.3740455521484183
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 32808457665634,
+    "xy_mm": [
+      2.610928443701531,
+      -4.264159080272487
+    ],
+    "v1": "pass",
+    "v2": "pass",
+    "v3": "pass"
+  },
+  {
+    "seed": 254083280445895,
+    "xy_mm": [
+      -3.124435832239867,
+      -3.9035753778062965
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 77681566245936,
+    "xy_mm": [
+      -4.1829694606495424,
+      -2.739117830848699
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 256737077553601,
+    "xy_mm": [
+      -4.371476141620227,
+      2.4269726704775914
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 11944841988581,
+    "xy_mm": [
+      4.818611238602499,
+      1.33453577367326
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 278860060915296,
+    "xy_mm": [
+      -4.194562163717345,
+      -2.7213320735828743
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 56864126780572,
+    "xy_mm": [
+      -4.042157121977848,
+      2.942951885648789
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 104504229407318,
+    "xy_mm": [
+      2.2767092624643817,
+      -4.451583418763361
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 57673568008041,
+    "xy_mm": [
+      3.1263283493861826,
+      3.902059847288899
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 53436162223001,
+    "xy_mm": [
+      -0.870653537634416,
+      4.92361274039751
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 14247563270339,
+    "xy_mm": [
+      -1.1317411030888263,
+      4.870232240415162
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 73938867019243,
+    "xy_mm": [
+      -3.2530485005559884,
+      -3.79706142339447
+    ],
+    "v1": "right layer not restored",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 126750877139555,
+    "xy_mm": [
+      -2.910992658156922,
+      -4.065233295169724
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 155613464274063,
+    "xy_mm": [
+      -0.7637387282511532,
+      4.941326052282859
+    ],
+    "v1": "not released",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 67072973534153,
+    "xy_mm": [
+      0.4807766892987019,
+      4.976831700492491
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 61520646574851,
+    "xy_mm": [
+      -4.581998680590139,
+      -2.001321586120088
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 145984076666980,
+    "xy_mm": [
+      3.52808104306699,
+      -3.5429710912666703
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 187849839309124,
+    "xy_mm": [
+      1.1611671331696807,
+      -4.8633004111247855
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 162652943731097,
+    "xy_mm": [
+      3.0852682898083335,
+      -3.934605390620915
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 135777580842943,
+    "xy_mm": [
+      0.2928904886842534,
+      4.991414144472316
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 179324036805228,
+    "xy_mm": [
+      4.7026602248666585,
+      -1.6985248922100236
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 47888801588598,
+    "xy_mm": [
+      -0.08468706797671433,
+      4.99928275860823
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 248517011104972,
+    "xy_mm": [
+      4.9980428714363985,
+      -0.13988372058176785
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 141849536572822,
+    "xy_mm": [
+      0.6773663587942602,
+      -4.953905006757175
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 141562594329381,
+    "xy_mm": [
+      3.0118543751105493,
+      -3.9910817109058843
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 106155619630390,
+    "xy_mm": [
+      4.833402946368937,
+      1.27992810658727
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 1155921088855,
+    "xy_mm": [
+      -3.617506221959524,
+      3.4516153803812104
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 216313491746827,
+    "xy_mm": [
+      -4.031507612340831,
+      -2.957523689108497
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 131955893777184,
+    "xy_mm": [
+      -3.0913485381716095,
+      -3.9298300491935083
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 56372483460257,
+    "xy_mm": [
+      2.0819853296601916,
+      -4.545914329051939
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 202431865656588,
+    "xy_mm": [
+      -4.982249753797373,
+      0.42093632628463745
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 265940794847393,
+    "xy_mm": [
+      4.928228967942381,
+      -0.8441322405485825
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 269333903633837,
+    "xy_mm": [
+      -2.2009769824075325,
+      4.489510031497004
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 115215521147024,
+    "xy_mm": [
+      -4.996069344231721,
+      -0.1982198467056926
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 20656646222532,
+    "xy_mm": [
+      2.839012341281591,
+      4.115824209809114
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 229092139122230,
+    "xy_mm": [
+      -2.4959436103487844,
+      -4.332466444643176
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 109554342407153,
+    "xy_mm": [
+      -3.7582461625721293,
+      3.2978153043358667
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 62079780397686,
+    "xy_mm": [
+      0.03053623020972386,
+      -4.999906752994957
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 16785842930958,
+    "xy_mm": [
+      -4.597769865877817,
+      -1.964818632959766
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 278448665345477,
+    "xy_mm": [
+      0.8884612840887987,
+      -4.920430524524788
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 243744057249421,
+    "xy_mm": [
+      3.899188159003335,
+      -3.1299092160457604
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 33604070845724,
+    "xy_mm": [
+      -3.42436438960173,
+      -3.6433128505835963
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 213198726580213,
+    "xy_mm": [
+      -4.976300048722467,
+      0.48624872759192866
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 217427541844135,
+    "xy_mm": [
+      -1.3384836562432998,
+      4.817516113306687
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 254169424815118,
+    "xy_mm": [
+      4.562108946625701,
+      2.0462555947676098
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 259380757482196,
+    "xy_mm": [
+      -4.836755856812994,
+      1.2671987932385365
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 93923897238849,
+    "xy_mm": [
+      4.452205830398362,
+      -2.275491868534544
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 67432899629341,
+    "xy_mm": [
+      2.4457887717366127,
+      -4.36097664337326
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 134974399227432,
+    "xy_mm": [
+      -4.546445234038164,
+      2.0808257336672047
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 275350790042757,
+    "xy_mm": [
+      -4.983844435352521,
+      0.40161504479502885
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 154415141844344,
+    "xy_mm": [
+      3.4324970388673153,
+      -3.6356518092588446
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 67261660716626,
+    "xy_mm": [
+      0.7473477414669005,
+      -4.943831646943929
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 266059455641867,
+    "xy_mm": [
+      3.2538858969390643,
+      -3.7963438423963995
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 252528712228602,
+    "xy_mm": [
+      -2.138507695706004,
+      -4.519600074719687
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 167991762095359,
+    "xy_mm": [
+      2.1973768949593246,
+      -4.491273180457733
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 166749927625484,
+    "xy_mm": [
+      3.6541887013203707,
+      3.41275620798535
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 146784541733583,
+    "xy_mm": [
+      1.2655199786626494,
+      4.8371953840635475
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 207238293467115,
+    "xy_mm": [
+      4.741925290178931,
+      1.5856054182429713
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 264911457973358,
+    "xy_mm": [
+      -3.2783694351984316,
+      3.7752210327816194
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 193800937704048,
+    "xy_mm": [
+      3.4750136124816233,
+      3.5950355204180413
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 111922888296366,
+    "xy_mm": [
+      -4.990359679018136,
+      -0.31033896634166336
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 127558325053020,
+    "xy_mm": [
+      4.997228461185284,
+      -0.1664563207563941
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 59947311392249,
+    "xy_mm": [
+      4.607925501873668,
+      1.9408819050066664
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 223118336691409,
+    "xy_mm": [
+      -3.6659203482317655,
+      3.4001511731716123
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 117605468005191,
+    "xy_mm": [
+      3.78299184411922,
+      3.2693994413848335
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 35515529603570,
+    "xy_mm": [
+      2.9960428678196402,
+      4.002964793023674
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 86439596724153,
+    "xy_mm": [
+      2.414405192515309,
+      4.37842980603265
+    ],
+    "v1": "unstable base",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 107778804356977,
+    "xy_mm": [
+      0.4429558309477366,
+      4.980340363050441
+    ],
+    "v1": "right layer not restored",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 93818443344798,
+    "xy_mm": [
+      -4.296750367848913,
+      -2.556938848778012
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 3078756592952,
+    "xy_mm": [
+      -4.961443971700118,
+      -0.6197368116229341
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  },
+  {
+    "seed": 26280293368670,
+    "xy_mm": [
+      4.94509586498037,
+      -0.7389363207706381
+    ],
+    "v1": "not settled",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 155855183022500,
+    "xy_mm": [
+      1.1093035659600363,
+      4.87539184051378
+    ],
+    "v1": "face turn or bimanual grip",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 247055873230334,
+    "xy_mm": [
+      3.2243123648194887,
+      3.8214931341129157
+    ],
+    "v1": "pass",
+    "v2": "face turn or bimanual grip",
+    "v3": "pass"
+  },
+  {
+    "seed": 251754299430690,
+    "xy_mm": [
+      -4.962780397267861,
+      0.6089423030910656
+    ],
+    "v1": "unstable base",
+    "v2": "unstable base",
+    "v3": "pass"
+  }
+]

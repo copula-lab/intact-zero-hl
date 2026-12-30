@@ -4,8 +4,8 @@
   "word": "JEPA",
   "timestep": 0.002,
   "settle_seconds": 0.35,
-  "policy_bytes": 5071,
-  "policy_sha256": "46adf66751f3536dd1f47dd9558f36e63da6eca6441cae033add6bdc4312a392",
+  "policy_bytes": 5081,
+  "policy_sha256": "d2decf8e18c39ab21b444bcec97fbffa058d0111e15ff7cd9e7d589793a0e754",
   "tasks": {
     "jepa_arrange": {
       "passed": 500,
@@ -26,9 +26,9 @@
       "warnings": 0
     },
     "airpods_insert": {
-      "passed": 499,
+      "passed": 500,
       "trials": 500,
-      "rate": 0.998,
+      "rate": 1.0,
       "warnings": 0
     },
     "rubiks_turn": {

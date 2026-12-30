@@ -8,14 +8,14 @@
     ],
     "seed": 871000,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.947,
-    "clearance_mm": 88.78,
+    "seconds": 4.85,
+    "max_error_mm": 0.523,
+    "clearance_mm": 89.16,
     "drift_mm": 1e-06,
-    "degrees": 90.516,
-    "dual_steps": 670,
+    "degrees": 90.412,
+    "dual_steps": 671,
     "initial_deg": -90.0,
-    "remaining_deg": 0.516
+    "remaining_deg": 0.412
   },
   {
     "input": "fixed",
@@ -26,10 +26,10 @@
     ],
     "seed": 871000,
     "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 207.111,
-    "clearance_mm": 219.13,
-    "drift_mm": 0.0,
+    "seconds": 4.85,
+    "max_error_mm": 191.914,
+    "clearance_mm": 203.34,
+    "drift_mm": 1e-06,
     "degrees": -0.0,
     "dual_steps": 0,
     "initial_deg": -90.0,
@@ -45,14 +45,14 @@
     ],
     "seed": 871001,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.844,
-    "clearance_mm": 88.66,
+    "seconds": 4.85,
+    "max_error_mm": 0.498,
+    "clearance_mm": 88.71,
     "drift_mm": 1e-06,
-    "degrees": 90.518,
-    "dual_steps": 665,
+    "degrees": 90.507,
+    "dual_steps": 669,
     "initial_deg": -90.0,
-    "remaining_deg": 0.518
+    "remaining_deg": 0.507
   },
   {
     "input": "fixed",
@@ -63,14 +63,14 @@
     ],
     "seed": 871001,
     "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 210.217,
-    "clearance_mm": 219.85,
+    "seconds": 4.85,
+    "max_error_mm": 194.467,
+    "clearance_mm": 220.15,
     "drift_mm": 0.0,
-    "degrees": -0.0,
+    "degrees": 2.548,
     "dual_steps": 0,
     "initial_deg": -90.0,
-    "remaining_deg": 90.0,
+    "remaining_deg": 87.452,
     "reason": "right layer not restored"
   },
   {
@@ -82,51 +82,44 @@
     ],
     "seed": 871002,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.691,
-    "clearance_mm": 89.54,
+    "seconds": 4.85,
+    "max_error_mm": 0.485,
+    "clearance_mm": 89.6,
     "drift_mm": 1e-06,
-    "degrees": 90.512,
-    "dual_steps": 667,
-    "initial_deg": -90.0,
-    "remaining_deg": 0.512
-  },
-  {
-    "input": "fixed",
-    "shift_mm": [
-      23.09698831278217,
-      9.567085809127246,
-      3.0614674589207187
-    ],
-    "seed": 871002,
-    "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 11.663,
-    "clearance_mm": 97.39,
-    "drift_mm": 0.000381,
-    "degrees": 90.0,
-    "dual_steps": 0,
-    "initial_deg": -90.0,
-    "remaining_deg": 0.0,
-    "reason": "face turn or bimanual grip"
-  },
-  {
-    "input": "measured",
-    "shift_mm": [
-      20.786740307563633,
-      13.889255825490054,
-      -1.5607225761290255
-    ],
-    "seed": 871003,
-    "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.435,
-    "clearance_mm": 92.76,
-    "drift_mm": 1e-06,
-    "degrees": 90.511,
+    "degrees": 90.513,
     "dual_steps": 664,
     "initial_deg": -90.0,
-    "remaining_deg": 0.511
+    "remaining_deg": 0.513
+  },
+  {
+    "input": "fixed",
+    "shift_mm": [
+      23.09698831278217,
+      9.567085809127246,
+      3.0614674589207187
+    ],
+    "seed": 871002,
+    "passed": false,
+    "reason": "not settled",
+    "seconds": 4.502
+  },
+  {
+    "input": "measured",
+    "shift_mm": [
+      20.786740307563633,
+      13.889255825490054,
+      -1.5607225761290255
+    ],
+    "seed": 871003,
+    "passed": true,
+    "seconds": 4.85,
+    "max_error_mm": 0.207,
+    "clearance_mm": 92.57,
+    "drift_mm": 1e-06,
+    "degrees": 90.513,
+    "dual_steps": 665,
+    "initial_deg": -90.0,
+    "remaining_deg": 0.513
   },
   {
     "input": "fixed",
@@ -137,14 +130,14 @@
     ],
     "seed": 871003,
     "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 17.977,
-    "clearance_mm": 107.74,
-    "drift_mm": 0.00069,
-    "degrees": 89.997,
+    "seconds": 4.85,
+    "max_error_mm": 7.55,
+    "clearance_mm": 98.6,
+    "drift_mm": 0.000648,
+    "degrees": 90.008,
     "dual_steps": 0,
     "initial_deg": -90.0,
-    "remaining_deg": 0.003,
+    "remaining_deg": 0.008,
     "reason": "face turn or bimanual grip"
   },
   {
@@ -156,14 +149,14 @@
     ],
     "seed": 871004,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.857,
-    "clearance_mm": 96.78,
+    "seconds": 4.85,
+    "max_error_mm": 0.41,
+    "clearance_mm": 96.41,
     "drift_mm": 1e-06,
-    "degrees": 90.516,
-    "dual_steps": 662,
+    "degrees": 90.515,
+    "dual_steps": 663,
     "initial_deg": -90.0,
-    "remaining_deg": 0.516
+    "remaining_deg": 0.515
   },
   {
     "input": "fixed",
@@ -174,14 +167,14 @@
     ],
     "seed": 871004,
     "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 147.209,
-    "clearance_mm": 188.75,
-    "drift_mm": 0.0,
-    "degrees": 2.796,
+    "seconds": 4.85,
+    "max_error_mm": 178.744,
+    "clearance_mm": 177.29,
+    "drift_mm": 1e-06,
+    "degrees": -0.0,
     "dual_steps": 0,
     "initial_deg": -90.0,
-    "remaining_deg": 87.204,
+    "remaining_deg": 90.0,
     "reason": "right layer not restored"
   },
   {
@@ -193,14 +186,14 @@
     ],
     "seed": 871005,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.972,
-    "clearance_mm": 99.3,
+    "seconds": 4.85,
+    "max_error_mm": 0.582,
+    "clearance_mm": 99.54,
     "drift_mm": 1e-06,
-    "degrees": 90.514,
-    "dual_steps": 621,
+    "degrees": 90.513,
+    "dual_steps": 610,
     "initial_deg": -90.0,
-    "remaining_deg": 0.514
+    "remaining_deg": 0.513
   },
   {
     "input": "fixed",
@@ -212,7 +205,7 @@
     "seed": 871005,
     "passed": false,
     "reason": "not released",
-    "seconds": 4.062
+    "seconds": 4.502
   },
   {
     "input": "measured",
@@ -223,14 +216,14 @@
     ],
     "seed": 871006,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.498,
-    "clearance_mm": 103.46,
+    "seconds": 4.85,
+    "max_error_mm": 0.297,
+    "clearance_mm": 103.36,
     "drift_mm": 1e-06,
-    "degrees": 90.511,
-    "dual_steps": 652,
+    "degrees": 90.512,
+    "dual_steps": 650,
     "initial_deg": -90.0,
-    "remaining_deg": 0.511
+    "remaining_deg": 0.512
   },
   {
     "input": "fixed",
@@ -241,14 +234,14 @@
     ],
     "seed": 871006,
     "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 226.93,
-    "clearance_mm": 187.26,
-    "drift_mm": 0.0,
-    "degrees": 9.974,
+    "seconds": 4.85,
+    "max_error_mm": 12.091,
+    "clearance_mm": 111.74,
+    "drift_mm": 5e-06,
+    "degrees": -0.003,
     "dual_steps": 0,
     "initial_deg": -90.0,
-    "remaining_deg": 80.026,
+    "remaining_deg": 90.003,
     "reason": "right layer not restored"
   },
   {
@@ -260,14 +253,14 @@
     ],
     "seed": 871007,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.495,
-    "clearance_mm": 106.0,
+    "seconds": 4.85,
+    "max_error_mm": 0.343,
+    "clearance_mm": 106.08,
     "drift_mm": 1e-06,
-    "degrees": 90.515,
-    "dual_steps": 616,
+    "degrees": 90.514,
+    "dual_steps": 605,
     "initial_deg": -90.0,
-    "remaining_deg": 0.515
+    "remaining_deg": 0.514
   },
   {
     "input": "fixed",
@@ -278,9 +271,300 @@
     ],
     "seed": 871007,
     "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 177.445,
-    "clearance_mm": 178.41,
+    "seconds": 4.85,
+    "max_error_mm": 176.42,
+    "clearance_mm": 177.02,
+    "drift_mm": 1e-06,
+    "degrees": -0.0,
+    "dual_steps": 0,
+    "initial_deg": -90.0,
+    "remaining_deg": 90.0,
+    "reason": "right layer not restored"
+  },
+  {
+    "input": "measured",
+    "shift_mm": [
+      1.5308084989341915e-15,
+      25.0,
+      -1.469576158976824e-15
+    ],
+    "seed": 871008,
+    "passed": true,
+    "seconds": 4.85,
+    "max_error_mm": 0.653,
+    "clearance_mm": 109.07,
+    "drift_mm": 1e-06,
+    "degrees": 90.515,
+    "dual_steps": 644,
+    "initial_deg": -90.0,
+    "remaining_deg": 0.515
+  },
+  {
+    "input": "fixed",
+    "shift_mm": [
+      1.5308084989341915e-15,
+      25.0,
+      -1.469576158976824e-15
+    ],
+    "seed": 871008,
+    "passed": false,
+    "reason": "not released",
+    "seconds": 4.502
+  },
+  {
+    "input": "measured",
+    "shift_mm": [
+      -4.877258050403205,
+      24.519632010080763,
+      4.444561864156816
+    ],
+    "seed": 871009,
+    "passed": true,
+    "seconds": 4.85,
+    "max_error_mm": 0.343,
+    "clearance_mm": 103.24,
+    "drift_mm": 1e-06,
+    "degrees": 90.491,
+    "dual_steps": 646,
+    "initial_deg": -90.0,
+    "remaining_deg": 0.491
+  },
+  {
+    "input": "fixed",
+    "shift_mm": [
+      -4.877258050403205,
+      24.519632010080763,
+      4.444561864156816
+    ],
+    "seed": 871009,
+    "passed": false,
+    "reason": "not released",
+    "seconds": 4.502
+  },
+  {
+    "input": "measured",
+    "shift_mm": [
+      -9.567085809127244,
+      23.09698831278217,
+      7.391036260090292
+    ],
+    "seed": 871010,
+    "passed": true,
+    "seconds": 4.85,
+    "max_error_mm": 0.359,
+    "clearance_mm": 98.16,
+    "drift_mm": 1e-06,
+    "degrees": 90.514,
+    "dual_steps": 645,
+    "initial_deg": -90.0,
+    "remaining_deg": 0.514
+  },
+  {
+    "input": "fixed",
+    "shift_mm": [
+      -9.567085809127244,
+      23.09698831278217,
+      7.391036260090292
+    ],
+    "seed": 871010,
+    "passed": false,
+    "reason": "not released",
+    "seconds": 4.502
+  },
+  {
+    "input": "measured",
+    "shift_mm": [
+      -13.88925582549005,
+      20.786740307563637,
+      7.846282243225845
+    ],
+    "seed": 871011,
+    "passed": true,
+    "seconds": 4.85,
+    "max_error_mm": 0.442,
+    "clearance_mm": 93.87,
+    "drift_mm": 1e-06,
+    "degrees": 90.515,
+    "dual_steps": 643,
+    "initial_deg": -90.0,
+    "remaining_deg": 0.515
+  },
+  {
+    "input": "fixed",
+    "shift_mm": [
+      -13.88925582549005,
+      20.786740307563637,
+      7.846282243225845
+    ],
+    "seed": 871011,
+    "passed": false,
+    "reason": "not released",
+    "seconds": 4.502
+  },
+  {
+    "input": "measured",
+    "shift_mm": [
+      -17.67766952966369,
+      17.677669529663692,
+      5.6568542494923815
+    ],
+    "seed": 871012,
+    "passed": true,
+    "seconds": 4.85,
+    "max_error_mm": 0.261,
+    "clearance_mm": 91.67,
+    "drift_mm": 1e-06,
+    "degrees": 90.513,
+    "dual_steps": 663,
+    "initial_deg": -90.0,
+    "remaining_deg": 0.513
+  },
+  {
+    "input": "fixed",
+    "shift_mm": [
+      -17.67766952966369,
+      17.677669529663692,
+      5.6568542494923815
+    ],
+    "seed": 871012,
+    "passed": false,
+    "reason": "not released",
+    "seconds": 4.502
+  },
+  {
+    "input": "measured",
+    "shift_mm": [
+      -20.786740307563637,
+      13.889255825490054,
+      1.5607225761290235
+    ],
+    "seed": 871013,
+    "passed": true,
+    "seconds": 4.85,
+    "max_error_mm": 0.382,
+    "clearance_mm": 90.85,
+    "drift_mm": 1e-06,
+    "degrees": 90.509,
+    "dual_steps": 664,
+    "initial_deg": -90.0,
+    "remaining_deg": 0.509
+  },
+  {
+    "input": "fixed",
+    "shift_mm": [
+      -20.786740307563637,
+      13.889255825490054,
+      1.5607225761290235
+    ],
+    "seed": 871013,
+    "passed": false,
+    "seconds": 4.85,
+    "max_error_mm": 188.203,
+    "clearance_mm": 178.22,
+    "drift_mm": 2e-06,
+    "degrees": 90.0,
+    "dual_steps": 0,
+    "initial_deg": -90.0,
+    "remaining_deg": 0.0,
+    "reason": "face turn or bimanual grip"
+  },
+  {
+    "input": "measured",
+    "shift_mm": [
+      -23.09698831278217,
+      9.567085809127247,
+      -3.061467458920719
+    ],
+    "seed": 871014,
+    "passed": true,
+    "seconds": 4.85,
+    "max_error_mm": 0.468,
+    "clearance_mm": 92.16,
+    "drift_mm": 1e-06,
+    "degrees": 90.513,
+    "dual_steps": 667,
+    "initial_deg": -90.0,
+    "remaining_deg": 0.513
+  },
+  {
+    "input": "fixed",
+    "shift_mm": [
+      -23.09698831278217,
+      9.567085809127247,
+      -3.061467458920719
+    ],
+    "seed": 871014,
+    "passed": false,
+    "reason": "not released",
+    "seconds": 4.502
+  },
+  {
+    "input": "measured",
+    "shift_mm": [
+      -24.519632010080763,
+      4.877258050403215,
+      -6.651756898420354
+    ],
+    "seed": 871015,
+    "passed": true,
+    "seconds": 4.85,
+    "max_error_mm": 0.313,
+    "clearance_mm": 93.97,
+    "drift_mm": 1e-06,
+    "degrees": 90.439,
+    "dual_steps": 666,
+    "initial_deg": -90.0,
+    "remaining_deg": 0.439
+  },
+  {
+    "input": "fixed",
+    "shift_mm": [
+      -24.519632010080763,
+      4.877258050403215,
+      -6.651756898420354
+    ],
+    "seed": 871015,
+    "passed": false,
+    "seconds": 4.85,
+    "max_error_mm": 9.266,
+    "clearance_mm": 87.25,
+    "drift_mm": 0.0,
+    "degrees": -0.0,
+    "dual_steps": 0,
+    "initial_deg": -90.0,
+    "remaining_deg": 90.0,
+    "reason": "right layer not restored"
+  },
+  {
+    "input": "measured",
+    "shift_mm": [
+      -25.0,
+      3.061616997868383e-15,
+      -8.0
+    ],
+    "seed": 871016,
+    "passed": true,
+    "seconds": 4.85,
+    "max_error_mm": 0.246,
+    "clearance_mm": 95.83,
+    "drift_mm": 1e-06,
+    "degrees": 90.351,
+    "dual_steps": 667,
+    "initial_deg": -90.0,
+    "remaining_deg": 0.351
+  },
+  {
+    "input": "fixed",
+    "shift_mm": [
+      -25.0,
+      3.061616997868383e-15,
+      -8.0
+    ],
+    "seed": 871016,
+    "passed": false,
+    "seconds": 4.85,
+    "max_error_mm": 6.886,
+    "clearance_mm": 90.12,
     "drift_mm": 0.0,
     "degrees": 0.0,
     "dual_steps": 0,
@@ -291,242 +575,18 @@
   {
     "input": "measured",
     "shift_mm": [
-      1.5308084989341915e-15,
-      25.0,
-      -1.469576158976824e-15
-    ],
-    "seed": 871008,
-    "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 1.028,
-    "clearance_mm": 108.93,
-    "drift_mm": 1e-06,
-    "degrees": 90.513,
-    "dual_steps": 650,
-    "initial_deg": -90.0,
-    "remaining_deg": 0.513
-  },
-  {
-    "input": "fixed",
-    "shift_mm": [
-      1.5308084989341915e-15,
-      25.0,
-      -1.469576158976824e-15
-    ],
-    "seed": 871008,
-    "passed": false,
-    "reason": "not released",
-    "seconds": 4.062
-  },
-  {
-    "input": "measured",
-    "shift_mm": [
-      -4.877258050403205,
-      24.519632010080763,
-      4.444561864156816
-    ],
-    "seed": 871009,
-    "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.718,
-    "clearance_mm": 103.07,
-    "drift_mm": 1e-06,
-    "degrees": 90.516,
-    "dual_steps": 648,
-    "initial_deg": -90.0,
-    "remaining_deg": 0.516
-  },
-  {
-    "input": "fixed",
-    "shift_mm": [
-      -4.877258050403205,
-      24.519632010080763,
-      4.444561864156816
-    ],
-    "seed": 871009,
-    "passed": false,
-    "reason": "not released",
-    "seconds": 4.062
-  },
-  {
-    "input": "measured",
-    "shift_mm": [
-      -9.567085809127244,
-      23.09698831278217,
-      7.391036260090292
-    ],
-    "seed": 871010,
-    "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.683,
-    "clearance_mm": 98.14,
-    "drift_mm": 1e-06,
-    "degrees": 90.514,
-    "dual_steps": 652,
-    "initial_deg": -90.0,
-    "remaining_deg": 0.514
-  },
-  {
-    "input": "fixed",
-    "shift_mm": [
-      -9.567085809127244,
-      23.09698831278217,
-      7.391036260090292
-    ],
-    "seed": 871010,
-    "passed": false,
-    "reason": "not released",
-    "seconds": 4.062
-  },
-  {
-    "input": "measured",
-    "shift_mm": [
-      -13.88925582549005,
-      20.786740307563637,
-      7.846282243225845
-    ],
-    "seed": 871011,
-    "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.694,
-    "clearance_mm": 93.62,
-    "drift_mm": 1e-06,
-    "degrees": 90.513,
-    "dual_steps": 645,
-    "initial_deg": -90.0,
-    "remaining_deg": 0.513
-  },
-  {
-    "input": "fixed",
-    "shift_mm": [
-      -13.88925582549005,
-      20.786740307563637,
-      7.846282243225845
-    ],
-    "seed": 871011,
-    "passed": false,
-    "reason": "not settled",
-    "seconds": 4.062
-  },
-  {
-    "input": "measured",
-    "shift_mm": [
-      -17.67766952966369,
-      17.677669529663692,
-      5.6568542494923815
-    ],
-    "seed": 871012,
-    "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.44,
-    "clearance_mm": 91.51,
-    "drift_mm": 1e-06,
-    "degrees": 90.516,
-    "dual_steps": 664,
-    "initial_deg": -90.0,
-    "remaining_deg": 0.516
-  },
-  {
-    "input": "fixed",
-    "shift_mm": [
-      -17.67766952966369,
-      17.677669529663692,
-      5.6568542494923815
-    ],
-    "seed": 871012,
-    "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 215.688,
-    "clearance_mm": 187.52,
-    "drift_mm": 0.0,
-    "degrees": 47.164,
-    "dual_steps": 0,
-    "initial_deg": -90.0,
-    "remaining_deg": 42.836,
-    "reason": "right layer not restored"
-  },
-  {
-    "input": "measured",
-    "shift_mm": [
-      -20.786740307563637,
-      13.889255825490054,
-      1.5607225761290235
-    ],
-    "seed": 871013,
-    "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.655,
-    "clearance_mm": 90.61,
-    "drift_mm": 1e-06,
-    "degrees": 90.512,
-    "dual_steps": 666,
-    "initial_deg": -90.0,
-    "remaining_deg": 0.512
-  },
-  {
-    "input": "fixed",
-    "shift_mm": [
-      -20.786740307563637,
-      13.889255825490054,
-      1.5607225761290235
-    ],
-    "seed": 871013,
-    "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 154.189,
-    "clearance_mm": 189.3,
-    "drift_mm": 0.0,
-    "degrees": 82.153,
-    "dual_steps": 0,
-    "initial_deg": -90.0,
-    "remaining_deg": 7.847,
-    "reason": "right layer not restored"
-  },
-  {
-    "input": "measured",
-    "shift_mm": [
-      -23.09698831278217,
-      9.567085809127247,
-      -3.061467458920719
-    ],
-    "seed": 871014,
-    "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.765,
-    "clearance_mm": 92.29,
-    "drift_mm": 1e-06,
-    "degrees": 90.51,
-    "dual_steps": 668,
-    "initial_deg": -90.0,
-    "remaining_deg": 0.51
-  },
-  {
-    "input": "fixed",
-    "shift_mm": [
-      -23.09698831278217,
-      9.567085809127247,
-      -3.061467458920719
-    ],
-    "seed": 871014,
-    "passed": false,
-    "reason": "not released",
-    "seconds": 4.062
-  },
-  {
-    "input": "measured",
-    "shift_mm": [
       -24.519632010080763,
-      4.877258050403215,
-      -6.651756898420354
+      -4.877258050403209,
+      -6.651756898420357
     ],
-    "seed": 871015,
+    "seed": 871017,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.63,
-    "clearance_mm": 94.13,
+    "seconds": 4.85,
+    "max_error_mm": 0.322,
+    "clearance_mm": 93.51,
     "drift_mm": 1e-06,
     "degrees": 90.504,
-    "dual_steps": 672,
+    "dual_steps": 667,
     "initial_deg": -90.0,
     "remaining_deg": 0.504
   },
@@ -534,70 +594,100 @@
     "input": "fixed",
     "shift_mm": [
       -24.519632010080763,
-      4.877258050403215,
-      -6.651756898420354
-    ],
-    "seed": 871015,
-    "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 4.698,
-    "clearance_mm": 95.57,
-    "drift_mm": 1e-06,
-    "degrees": -0.01,
-    "dual_steps": 0,
-    "initial_deg": -90.0,
-    "remaining_deg": 90.01,
-    "reason": "right layer not restored"
-  },
-  {
-    "input": "measured",
-    "shift_mm": [
-      -25.0,
-      3.061616997868383e-15,
-      -8.0
-    ],
-    "seed": 871016,
-    "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.343,
-    "clearance_mm": 95.93,
-    "drift_mm": 1e-06,
-    "degrees": 90.377,
-    "dual_steps": 670,
-    "initial_deg": -90.0,
-    "remaining_deg": 0.377
-  },
-  {
-    "input": "fixed",
-    "shift_mm": [
-      -25.0,
-      3.061616997868383e-15,
-      -8.0
-    ],
-    "seed": 871016,
-    "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 0.289,
-    "clearance_mm": 95.91,
-    "drift_mm": 1e-06,
-    "degrees": 0.008,
-    "dual_steps": 0,
-    "initial_deg": -90.0,
-    "remaining_deg": 89.992,
-    "reason": "right layer not restored"
-  },
-  {
-    "input": "measured",
-    "shift_mm": [
-      -24.519632010080763,
       -4.877258050403209,
       -6.651756898420357
     ],
     "seed": 871017,
+    "passed": false,
+    "seconds": 4.85,
+    "max_error_mm": 6.078,
+    "clearance_mm": 90.21,
+    "drift_mm": 0.0,
+    "degrees": 0.0,
+    "dual_steps": 0,
+    "initial_deg": -90.0,
+    "remaining_deg": 90.0,
+    "reason": "right layer not restored"
+  },
+  {
+    "input": "measured",
+    "shift_mm": [
+      -23.096988312782173,
+      -9.567085809127242,
+      -3.0614674589207245
+    ],
+    "seed": 871018,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.508,
-    "clearance_mm": 93.34,
+    "seconds": 4.85,
+    "max_error_mm": 0.761,
+    "clearance_mm": 92.02,
+    "drift_mm": 1e-06,
+    "degrees": 90.505,
+    "dual_steps": 674,
+    "initial_deg": -90.0,
+    "remaining_deg": 0.505
+  },
+  {
+    "input": "fixed",
+    "shift_mm": [
+      -23.096988312782173,
+      -9.567085809127242,
+      -3.0614674589207245
+    ],
+    "seed": 871018,
+    "passed": false,
+    "reason": "not settled",
+    "seconds": 4.502
+  },
+  {
+    "input": "measured",
+    "shift_mm": [
+      -20.78674030756364,
+      -13.88925582549005,
+      1.5607225761290175
+    ],
+    "seed": 871019,
+    "passed": true,
+    "seconds": 4.85,
+    "max_error_mm": 0.068,
+    "clearance_mm": 91.24,
+    "drift_mm": 1e-06,
+    "degrees": 90.503,
+    "dual_steps": 670,
+    "initial_deg": -90.0,
+    "remaining_deg": 0.503
+  },
+  {
+    "input": "fixed",
+    "shift_mm": [
+      -20.78674030756364,
+      -13.88925582549005,
+      1.5607225761290175
+    ],
+    "seed": 871019,
+    "passed": false,
+    "seconds": 4.85,
+    "max_error_mm": 174.907,
+    "clearance_mm": 178.53,
+    "drift_mm": 0.0,
+    "degrees": 71.685,
+    "dual_steps": 0,
+    "initial_deg": -90.0,
+    "remaining_deg": 18.315,
+    "reason": "right layer not restored"
+  },
+  {
+    "input": "measured",
+    "shift_mm": [
+      -17.677669529663692,
+      -17.67766952966369,
+      5.656854249492373
+    ],
+    "seed": 871020,
+    "passed": true,
+    "seconds": 4.85,
+    "max_error_mm": 0.399,
+    "clearance_mm": 91.92,
     "drift_mm": 1e-06,
     "degrees": 90.505,
     "dual_steps": 670,
@@ -607,53 +697,46 @@
   {
     "input": "fixed",
     "shift_mm": [
-      -24.519632010080763,
-      -4.877258050403209,
-      -6.651756898420357
+      -17.677669529663692,
+      -17.67766952966369,
+      5.656854249492373
     ],
-    "seed": 871017,
+    "seed": 871020,
     "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 5.054,
-    "clearance_mm": 97.03,
-    "drift_mm": 1e-06,
-    "degrees": -0.004,
-    "dual_steps": 0,
-    "initial_deg": -90.0,
-    "remaining_deg": 90.004,
-    "reason": "right layer not restored"
+    "reason": "not released",
+    "seconds": 4.502
   },
   {
     "input": "measured",
     "shift_mm": [
-      -23.096988312782173,
-      -9.567085809127242,
-      -3.0614674589207245
+      -13.889255825490054,
+      -20.786740307563633,
+      7.8462822432258434
     ],
-    "seed": 871018,
+    "seed": 871021,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 1.079,
-    "clearance_mm": 91.91,
+    "seconds": 4.85,
+    "max_error_mm": 0.33,
+    "clearance_mm": 93.97,
     "drift_mm": 1e-06,
-    "degrees": 90.506,
-    "dual_steps": 676,
+    "degrees": 90.392,
+    "dual_steps": 653,
     "initial_deg": -90.0,
-    "remaining_deg": 0.506
+    "remaining_deg": 0.392
   },
   {
     "input": "fixed",
     "shift_mm": [
-      -23.096988312782173,
-      -9.567085809127242,
-      -3.0614674589207245
+      -13.889255825490054,
+      -20.786740307563633,
+      7.8462822432258434
     ],
-    "seed": 871018,
+    "seed": 871021,
     "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 147.086,
-    "clearance_mm": 190.79,
-    "drift_mm": 0.0,
+    "seconds": 4.85,
+    "max_error_mm": 240.352,
+    "clearance_mm": 200.69,
+    "drift_mm": 8e-06,
     "degrees": 90.0,
     "dual_steps": 0,
     "initial_deg": -90.0,
@@ -663,124 +746,20 @@
   {
     "input": "measured",
     "shift_mm": [
-      -20.78674030756364,
-      -13.88925582549005,
-      1.5607225761290175
-    ],
-    "seed": 871019,
-    "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.14,
-    "clearance_mm": 91.21,
-    "drift_mm": 1e-06,
-    "degrees": 90.416,
-    "dual_steps": 670,
-    "initial_deg": -90.0,
-    "remaining_deg": 0.416
-  },
-  {
-    "input": "fixed",
-    "shift_mm": [
-      -20.78674030756364,
-      -13.88925582549005,
-      1.5607225761290175
-    ],
-    "seed": 871019,
-    "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 154.495,
-    "clearance_mm": 189.0,
-    "drift_mm": 0.0,
-    "degrees": 13.799,
-    "dual_steps": 0,
-    "initial_deg": -90.0,
-    "remaining_deg": 76.201,
-    "reason": "right layer not restored"
-  },
-  {
-    "input": "measured",
-    "shift_mm": [
-      -17.677669529663692,
-      -17.67766952966369,
-      5.656854249492373
-    ],
-    "seed": 871020,
-    "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.844,
-    "clearance_mm": 92.11,
-    "drift_mm": 1e-06,
-    "degrees": 90.461,
-    "dual_steps": 667,
-    "initial_deg": -90.0,
-    "remaining_deg": 0.461
-  },
-  {
-    "input": "fixed",
-    "shift_mm": [
-      -17.677669529663692,
-      -17.67766952966369,
-      5.656854249492373
-    ],
-    "seed": 871020,
-    "passed": false,
-    "reason": "not released",
-    "seconds": 4.062
-  },
-  {
-    "input": "measured",
-    "shift_mm": [
-      -13.889255825490054,
-      -20.786740307563633,
-      7.8462822432258434
-    ],
-    "seed": 871021,
-    "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.708,
-    "clearance_mm": 93.72,
-    "drift_mm": 1e-06,
-    "degrees": 90.51,
-    "dual_steps": 657,
-    "initial_deg": -90.0,
-    "remaining_deg": 0.51
-  },
-  {
-    "input": "fixed",
-    "shift_mm": [
-      -13.889255825490054,
-      -20.786740307563633,
-      7.8462822432258434
-    ],
-    "seed": 871021,
-    "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 215.621,
-    "clearance_mm": 232.41,
-    "drift_mm": 0.0,
-    "degrees": 46.99,
-    "dual_steps": 0,
-    "initial_deg": -90.0,
-    "remaining_deg": 43.01,
-    "reason": "right layer not restored"
-  },
-  {
-    "input": "measured",
-    "shift_mm": [
       -9.56708580912726,
       -23.096988312782162,
       7.391036260090299
     ],
     "seed": 871022,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.62,
-    "clearance_mm": 98.28,
+    "seconds": 4.85,
+    "max_error_mm": 0.386,
+    "clearance_mm": 98.2,
     "drift_mm": 1e-06,
-    "degrees": 90.483,
-    "dual_steps": 621,
+    "degrees": 90.465,
+    "dual_steps": 630,
     "initial_deg": -90.0,
-    "remaining_deg": 0.483
+    "remaining_deg": 0.465
   },
   {
     "input": "fixed",
@@ -791,14 +770,14 @@
     ],
     "seed": 871022,
     "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 215.759,
-    "clearance_mm": 193.21,
+    "seconds": 4.85,
+    "max_error_mm": 179.135,
+    "clearance_mm": 186.37,
     "drift_mm": 0.0,
-    "degrees": 49.802,
+    "degrees": 10.6,
     "dual_steps": 0,
     "initial_deg": -90.0,
-    "remaining_deg": 40.198,
+    "remaining_deg": 79.4,
     "reason": "right layer not restored"
   },
   {
@@ -810,14 +789,14 @@
     ],
     "seed": 871023,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.989,
-    "clearance_mm": 102.61,
+    "seconds": 4.85,
+    "max_error_mm": 0.467,
+    "clearance_mm": 102.93,
     "drift_mm": 1e-06,
-    "degrees": 90.467,
-    "dual_steps": 662,
+    "degrees": 90.395,
+    "dual_steps": 658,
     "initial_deg": -90.0,
-    "remaining_deg": 0.467
+    "remaining_deg": 0.395
   },
   {
     "input": "fixed",
@@ -829,7 +808,7 @@
     "seed": 871023,
     "passed": false,
     "reason": "unstable base",
-    "seconds": 2.264
+    "seconds": 2.734
   },
   {
     "input": "measured",
@@ -840,12 +819,12 @@
     ],
     "seed": 871024,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.832,
-    "clearance_mm": 108.6,
+    "seconds": 4.85,
+    "max_error_mm": 0.369,
+    "clearance_mm": 108.94,
     "drift_mm": 1e-06,
     "degrees": 90.505,
-    "dual_steps": 669,
+    "dual_steps": 664,
     "initial_deg": -90.0,
     "remaining_deg": 0.505
   },
@@ -858,114 +837,77 @@
     ],
     "seed": 871024,
     "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 16.422,
-    "clearance_mm": 105.59,
-    "drift_mm": 0.000137,
-    "degrees": 90.001,
+    "seconds": 4.85,
+    "max_error_mm": 164.299,
+    "clearance_mm": 197.22,
+    "drift_mm": 0.0,
+    "degrees": 18.762,
     "dual_steps": 0,
     "initial_deg": -90.0,
-    "remaining_deg": 0.001,
-    "reason": "face turn or bimanual grip"
-  },
-  {
-    "input": "measured",
-    "shift_mm": [
-      4.877258050403208,
-      -24.519632010080763,
-      -4.444561864156813
-    ],
-    "seed": 871025,
-    "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.804,
-    "clearance_mm": 106.77,
-    "drift_mm": 1e-06,
-    "degrees": 90.457,
-    "dual_steps": 662,
-    "initial_deg": -90.0,
-    "remaining_deg": 0.457
-  },
-  {
-    "input": "fixed",
-    "shift_mm": [
-      4.877258050403208,
-      -24.519632010080763,
-      -4.444561864156813
-    ],
-    "seed": 871025,
-    "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 184.916,
-    "clearance_mm": 187.26,
-    "drift_mm": 1.8e-05,
-    "degrees": 87.266,
-    "dual_steps": 0,
-    "initial_deg": -90.0,
-    "remaining_deg": 2.734,
+    "remaining_deg": 71.238,
     "reason": "right layer not restored"
   },
   {
     "input": "measured",
     "shift_mm": [
-      9.567085809127251,
-      -23.096988312782166,
-      -7.391036260090297
+      4.877258050403208,
+      -24.519632010080763,
+      -4.444561864156813
     ],
-    "seed": 871026,
+    "seed": 871025,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.509,
-    "clearance_mm": 102.8,
+    "seconds": 4.85,
+    "max_error_mm": 0.4,
+    "clearance_mm": 106.55,
     "drift_mm": 1e-06,
-    "degrees": 90.441,
-    "dual_steps": 650,
+    "degrees": 90.45,
+    "dual_steps": 656,
     "initial_deg": -90.0,
-    "remaining_deg": 0.441
+    "remaining_deg": 0.45
   },
   {
     "input": "fixed",
     "shift_mm": [
-      9.567085809127251,
-      -23.096988312782166,
-      -7.391036260090297
+      4.877258050403208,
+      -24.519632010080763,
+      -4.444561864156813
     ],
-    "seed": 871026,
+    "seed": 871025,
     "passed": false,
-    "reason": "not settled",
-    "seconds": 4.062
+    "reason": "unstable base",
+    "seconds": 1.682
   },
   {
     "input": "measured",
     "shift_mm": [
-      13.889255825490048,
-      -20.78674030756364,
-      -7.846282243225845
+      9.567085809127251,
+      -23.096988312782166,
+      -7.391036260090297
     ],
-    "seed": 871027,
+    "seed": 871026,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.656,
-    "clearance_mm": 99.99,
+    "seconds": 4.85,
+    "max_error_mm": 0.245,
+    "clearance_mm": 103.04,
     "drift_mm": 1e-06,
-    "degrees": 90.452,
-    "dual_steps": 661,
+    "degrees": 90.449,
+    "dual_steps": 647,
     "initial_deg": -90.0,
-    "remaining_deg": 0.452
+    "remaining_deg": 0.449
   },
   {
     "input": "fixed",
     "shift_mm": [
-      13.889255825490048,
-      -20.78674030756364,
-      -7.846282243225845
+      9.567085809127251,
+      -23.096988312782166,
+      -7.391036260090297
     ],
-    "seed": 871027,
+    "seed": 871026,
     "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 149.099,
-    "clearance_mm": 185.16,
-    "drift_mm": 2e-06,
+    "seconds": 4.85,
+    "max_error_mm": 153.268,
+    "clearance_mm": 182.05,
+    "drift_mm": 8e-06,
     "degrees": -0.0,
     "dual_steps": 0,
     "initial_deg": -90.0,
@@ -975,20 +917,50 @@
   {
     "input": "measured",
     "shift_mm": [
+      13.889255825490048,
+      -20.78674030756364,
+      -7.846282243225845
+    ],
+    "seed": 871027,
+    "passed": true,
+    "seconds": 4.85,
+    "max_error_mm": 0.475,
+    "clearance_mm": 99.97,
+    "drift_mm": 1e-06,
+    "degrees": 90.504,
+    "dual_steps": 669,
+    "initial_deg": -90.0,
+    "remaining_deg": 0.504
+  },
+  {
+    "input": "fixed",
+    "shift_mm": [
+      13.889255825490048,
+      -20.78674030756364,
+      -7.846282243225845
+    ],
+    "seed": 871027,
+    "passed": false,
+    "reason": "not settled",
+    "seconds": 4.502
+  },
+  {
+    "input": "measured",
+    "shift_mm": [
       17.677669529663685,
       -17.677669529663692,
       -5.656854249492379
     ],
     "seed": 871028,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.316,
-    "clearance_mm": 95.8,
+    "seconds": 4.85,
+    "max_error_mm": 0.219,
+    "clearance_mm": 95.88,
     "drift_mm": 1e-06,
-    "degrees": 90.407,
-    "dual_steps": 665,
+    "degrees": 90.505,
+    "dual_steps": 666,
     "initial_deg": -90.0,
-    "remaining_deg": 0.407
+    "remaining_deg": 0.505
   },
   {
     "input": "fixed",
@@ -999,14 +971,14 @@
     ],
     "seed": 871028,
     "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 148.13,
-    "clearance_mm": 188.32,
+    "seconds": 4.85,
+    "max_error_mm": 177.15,
+    "clearance_mm": 177.12,
     "drift_mm": 0.0,
-    "degrees": -0.571,
+    "degrees": 0.0,
     "dual_steps": 0,
     "initial_deg": -90.0,
-    "remaining_deg": 90.571,
+    "remaining_deg": 90.0,
     "reason": "right layer not restored"
   },
   {
@@ -1018,14 +990,14 @@
     ],
     "seed": 871029,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.388,
-    "clearance_mm": 92.75,
+    "seconds": 4.85,
+    "max_error_mm": 0.266,
+    "clearance_mm": 92.64,
     "drift_mm": 1e-06,
-    "degrees": 90.393,
-    "dual_steps": 669,
+    "degrees": 90.504,
+    "dual_steps": 672,
     "initial_deg": -90.0,
-    "remaining_deg": 0.393
+    "remaining_deg": 0.504
   },
   {
     "input": "fixed",
@@ -1036,14 +1008,14 @@
     ],
     "seed": 871029,
     "passed": false,
-    "seconds": 4.41,
-    "max_error_mm": 228.408,
-    "clearance_mm": 183.79,
-    "drift_mm": 0.0,
-    "degrees": -0.571,
+    "seconds": 4.85,
+    "max_error_mm": 189.671,
+    "clearance_mm": 176.12,
+    "drift_mm": 3e-06,
+    "degrees": -0.0,
     "dual_steps": 0,
     "initial_deg": -90.0,
-    "remaining_deg": 90.571,
+    "remaining_deg": 90.0,
     "reason": "right layer not restored"
   },
   {
@@ -1055,12 +1027,12 @@
     ],
     "seed": 871030,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.251,
-    "clearance_mm": 89.81,
+    "seconds": 4.85,
+    "max_error_mm": 0.137,
+    "clearance_mm": 89.77,
     "drift_mm": 1e-06,
     "degrees": 90.373,
-    "dual_steps": 670,
+    "dual_steps": 671,
     "initial_deg": -90.0,
     "remaining_deg": 0.373
   },
@@ -1073,8 +1045,15 @@
     ],
     "seed": 871030,
     "passed": false,
-    "reason": "not settled",
-    "seconds": 4.062
+    "seconds": 4.85,
+    "max_error_mm": 166.541,
+    "clearance_mm": 200.97,
+    "drift_mm": 0.0,
+    "degrees": 44.244,
+    "dual_steps": 0,
+    "initial_deg": -90.0,
+    "remaining_deg": 45.756,
+    "reason": "right layer not restored"
   },
   {
     "input": "measured",
@@ -1085,14 +1064,14 @@
     ],
     "seed": 871031,
     "passed": true,
-    "seconds": 4.41,
-    "max_error_mm": 0.822,
-    "clearance_mm": 89.43,
+    "seconds": 4.85,
+    "max_error_mm": 0.496,
+    "clearance_mm": 89.11,
     "drift_mm": 1e-06,
-    "degrees": 90.433,
-    "dual_steps": 667,
+    "degrees": 90.406,
+    "dual_steps": 668,
     "initial_deg": -90.0,
-    "remaining_deg": 0.433
+    "remaining_deg": 0.406
   },
   {
     "input": "fixed",
@@ -1103,7 +1082,14 @@
     ],
     "seed": 871031,
     "passed": false,
-    "reason": "not released",
-    "seconds": 4.062
+    "seconds": 4.85,
+    "max_error_mm": 191.295,
+    "clearance_mm": 180.21,
+    "drift_mm": 6e-06,
+    "degrees": 0.0,
+    "dual_steps": 0,
+    "initial_deg": -90.0,
+    "remaining_deg": 90.0,
+    "reason": "right layer not restored"
   }
 ]

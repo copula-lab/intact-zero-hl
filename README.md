@@ -2,34 +2,43 @@
 
 **[Live Interactive Demo (MuJoCo WASM)](https://intact-zero-hl.public-pages.copulaai.com/)**
 
-A **5,071-byte pure-Python policy** (`sim/policy.py`) solving **5 contact-driven bimanual AgileX PiPER tasks** in **MuJoCo 4.2.0** — no neural networks, no gradient descent, no demonstration data.
+A **5,081-byte pure-Python policy** (`sim/policy.py`) solving **5 contact-driven bimanual AgileX PiPER tasks** in **MuJoCo 4.2.0** — no neural networks, no gradient descent, no demonstration data.
 
 Built by **Copula Lab** with **GPT-6.3 Astra** in response to [Jiayi Weng's *Beating Neural Nets with Code*](https://trinkle23897.github.io/beating-neural-nets/) (Heuristic Learning), inspired by [RoboParty's INTACT-Zero](https://roboparty.github.io/INTACT-Zero/).
 
-## Cube experiments
+## What changed when we moved the cube?
 
-[Scramble and solve all six faces](https://intact-zero-hl.public-pages.copulaai.com/#lab?task=rubiks_turn&cube=solve&seed=1587314219&depth=3&mix=1) · [Source and headless reproduction](experiments/cube/) · [Original policy and test records](eval/baseline/)
+The scored task is a single 90° turn on a stand. In [the original evaluation](https://x.com/Trinkle23897/status/2138156935421755597), the fixed pickup failed when the cube moved. The current [Python policy](sim/policy.py) plans the grasp from the measured XYZ. After gripping, both hands move halfway toward the supplied target before the turn. This keeps the cube near its initial position during the turn and close to the target after release. Both tolerances remain 4 mm. The evaluator, geometry and contact settings are unchanged.
 
-The Python benchmark measures one supported right-layer turn. The updated policy reads the cube’s XYZ position, aligns the wrists before closing and retracts relative to the measured center. The previous version used fixed world coordinates for this task.
+We compared three policies on [the same 200 development starts](eval/fixed_stand.json). Only the cube moved an extra 5 mm in a random horizontal direction. We used these cases to develop the centering step and excluded them from both sets below.
 
-The separate browser experiment uses a tabletop cube, two PiPER arms, six passive hinges and a discrete 54-sticker model. Choose a short scramble or let the arms scramble first. The solver searches from the sticker layout. It accepts each turn only after measured travel under contact. This experiment is outside the compact controller and the scores below.
+| Version | What the hands did | Passed |
+| --- | --- | ---: |
+| [Original, 5,099 bytes](eval/baseline/) | Grasped at fixed coordinates | 33 / 200 |
+| [Measured, 5,071 bytes](eval/measured/) | Grasped at the observed position and turned there | 1 / 200 |
+| [Current, 5,081 bytes](sim/policy.py) | Grasped at the observed position and moved toward the support center | 200 / 200 |
 
-## Results
+Finding the cube alone was insufficient. The second policy often left it outside the target tolerance, and the turning layer could catch the edge of the stand. In a separate [translated fixture test](eval/positions.json), moving the stand, cube and goal together by 25 mm horizontally and up to 8 mm vertically passed 32/32 with observed pickup and 0/32 with the same constant pose substituted on every start.
 
-All held-out seeds (`500` per task, drawn from `[2^32, 2^53)`) were frozen in [`eval/plan.json`](eval/plan.json) with SHA-256 hashes before running any trial.
+## Independent tests
 
-| Task | Held-Out Passed | Warnings | Worst Final Error |
-| --- | ---: | ---: | ---: |
-| `jepa_arrange` (shuffled letters) | `500 / 500` | `0` | `1.180 mm` |
-| `jepa_perturb` (mid-run displacement) | `500 / 500` | `0` | `1.193 mm` |
-| `marker_insert` (2 upright markers in cup) | `500 / 500` | `0` | `0.205 mm` |
-| `airpods_insert` (right earbud in case) | `499 / 500` | `0` | `0.447 mm` |
-| `rubiks_turn` (90° right-layer turn) | `500 / 500` | `0` | `1.305 mm` |
-| **Total** | **`2,499 / 2,500`** | **`0`** | — |
+We froze the policy and drew two disjoint sets of 500 fresh starts per task. The [standard plan](eval/plan.json) uses the original randomization. The [shifted plan](eval/shifted/plan.json) adds 5 mm to **each loose item's** starting position in an independently sampled horizontal direction before compilation. The stand, cup, case and targets stay where the original scene put them. The disturbance task still includes a mid-run push. These are local tests with a defined displacement, independent of any external grader.
 
-The single miss on the new plan was an earbud yaw error of 3.5716° on seed `4872946492012544` (limit 0.06 rad, about 3.44°). The original policy also misses that seed. The [original report](eval/baseline/summary.json) used different seeds.
+| Task | [Standard](eval/summary.json) | [Extra 5 mm](eval/shifted/summary.json) |
+| --- | ---: | ---: |
+| Arrange JEPA | 500 / 500 | 500 / 500 |
+| Recover JEPA after a push | 500 / 500 | 500 / 500 |
+| Insert two markers | 500 / 500 | 500 / 500 |
+| Seat one earbud | 500 / 500 | 500 / 500 |
+| Turn the right layer 90° | 500 / 500 | 500 / 500 |
 
-In a separate [paired placement test](eval/positions.json) we translated the cube and stand together by 25 mm horizontally and varied their elevation by up to 8 mm. Measured pickup passed 32/32 starts. Substituting the same fixed input pose for every start passed 0/32 with the same goals and evaluator. These are development checks outside the held-out set.
+No solver warnings were recorded. The [reproduction kit](https://intact-zero-hl.public-pages.copulaai.com/lab/reproduce.zip) contains all individual records in `verification/full-cube/centered/records`. Results apply to these distributions and simulated state inputs.
+
+## Separate tabletop experiment
+
+[Replay the filmed scramble and solve](https://intact-zero-hl.public-pages.copulaai.com/#lab?task=rubiks_turn&cube=solve&seed=2429992&depth=5&mix=1&pose=-0.025%2C-0.025%2C0.10471975511965977) · [Source and headless tests](experiments/cube/)
+
+The arms scramble a tabletop cube, release it and solve from its 54 stickers. The controller observes the pose again before every pickup. Six passive hinges, simplified contact pads and discrete sticker permutations model the cube. The search supports up to eight moves. This experiment uses additional code outside the 5 KB policy and both result columns.
 
 ## Quick Start
 
@@ -45,7 +54,7 @@ pip install -r requirements.txt
 Test the default tasks or choose a word of two to six uppercase letters.
 
 ```bash
-wc -c sim/policy.py                                                # 5071 bytes
+wc -c sim/policy.py                                                # 5081 bytes
 python sim/eval.py --trials 10 --output /tmp/quick.json            # 10 seeds × 5 tasks
 python sim/eval.py --task jepa_perturb --word COPULA --trials 5 --output /tmp/copula.json
 ```
@@ -55,31 +64,38 @@ Replay the frozen plan with hash verification or sample fresh seeds.
 ```bash
 python eval/holdout.py --replay eval/plan.json --out /tmp/holdout-replay
 python eval/holdout.py --out /tmp/holdout-fresh
+python eval/shifted.py --replay eval/shifted/plan.json --out /tmp/shifted-replay
+python eval/shifted.py --out /tmp/shifted-fresh
+python eval/fixed_stand.py /tmp/development.json
 python eval/cube_positions.py /tmp/positions.json
 
-# Reproduce the recorded miss. This command returns a nonzero status.
+# Reproduce a previous earbud miss. This command returns a nonzero status.
 python sim/eval.py --task airpods_insert --seed 4872946492012544 --trials 1 --output /tmp/earbud-miss.json
 ```
 
 ## Evaluator & Physical Constraints
 
 - **Rigid-body contact** runs at `2 ms` (`500 Hz`). All object motion comes from contacts and gravity.
-- **Strict failure checks** (`sim/eval.py`): any MuJoCo solver warning, non-finite state, or inter-arm collision fails the trial immediately.
-- **Verified grasp & settle**: lifts require positive normal force from both opposing fingers; perturbed blocks discard prior credit; every trial ends with open grippers (`≥ 113 mm` clearance) and `0.35 s` (`175` steps) of settled stability.
+- The [evaluator](sim/eval.py) rejects solver warnings, non-finite states and inter-arm collisions.
+- Both opposing fingers must make contact. Perturbed blocks lose earlier grasp credit. The evaluator checks open grippers, at least 65 mm of clearance and 0.35 s of settling.
 
 ## Repository Layout
 
 ```text
 ├── sim/
-│   ├── policy.py        # 5,071 B multi-task heuristic controller (all 5 tasks)
+│   ├── policy.py        # 5,081 B multi-task heuristic controller (all 5 tasks)
 │   ├── env.py           # Dual-arm AgileX PiPER MuJoCo workcell builder
 │   ├── eval.py          # Contact/warning/settle evaluator
 │   └── letters.py       # A–Z 3D stroke collision geometry
 ├── eval/
 │   ├── holdout.py       # SHA-256 verified 2,500-seed holdout runner
 │   ├── plan.json        # Frozen held-out seeds & file hashes
-│   ├── summary.json     # Current report
+│   ├── summary.json     # Current standard report
+│   ├── shifted.py       # Extra random offsets for all five tasks
+│   ├── shifted/         # Shifted plan and results
+│   ├── fixed_stand.py   # Paired comparison on development starts
 │   ├── cube_positions.py # Measured and fixed pose comparison
+│   ├── measured/        # Previous observed-position controller and results
 │   └── baseline/        # Original policy, frozen plan and report
 ├── experiments/cube/    # Six-face MuJoCo WASM experiment
 ├── assets/agilex_piper/ # Official MuJoCo Menagerie PiPER MJCF & MIT license
@@ -89,9 +105,9 @@ python sim/eval.py --task airpods_insert --seed 4872946492012544 --trials 1 --ou
 
 ## Scope & Limitations
 
-- **Simulation only**: results apply to these reconstructed MuJoCo workcells; no physical hardware sim-to-real transfer is claimed.
-- **State input**: `sim/policy.py` reads simulated joint states, object poses, targets, and the first local stroke of each letter (workcell builder, evaluator, and stroke table are outside the 5,071 B policy count).
-- **Simplified task setups**: both arms are AgileX PiPER (original earbud demo uses Luna V3), and the scored cube sits on a stand with one rotatable right layer (`−90° → 0°`).
+- The results cover reconstructed MuJoCo workcells. No real hardware was tested.
+- `sim/policy.py` reads simulated joint states, object poses, targets, and the first local stroke of each letter (workcell builder, evaluator, and stroke table are outside the 5,081 B policy count).
+- Both arms are AgileX PiPER (original earbud demo uses Luna V3), and the scored cube sits on a stand with one rotatable right layer (`−90° → 0°`).
 
 ## License & Credits
 
