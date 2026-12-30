@@ -41,6 +41,8 @@ try{
     await walk(end)
     await page.mouse.up()
   }
+  // Preserve the original horizontal-force disturbance on newer builds.
+  await page.keyboard.down('Shift')
   await walk(14.54)
   await shot('placed')
   if(collision){
@@ -60,6 +62,7 @@ try{
     await walk(17.64)
     await drag([-.0395,-.112],[-.1365,-.006],18.98,[-.0395,-.006],18.49)
   }
+  await page.keyboard.up('Shift')
   await walk(19.01)
   report.dragLog=await page.locator('#log li').allInnerTexts()
   await shot('stack')

@@ -36,6 +36,8 @@ No solver warnings were recorded. The [reproduction kit](https://intact-zero-hl.
 
 ## Overlapping letters in the Playground
 
+Drag a loose letter directly onto another, even while paused. The robot holds still until the letter settles. [20 quick-release tests](experiments/letters/drops.json) check the contact forces and the final layout. Drag a marker, the loose earbud or the cube to change its start and restart the same seed. **Cube** opens the six-face experiment.
+
 [Try A stacked on P](https://intact-zero-hl.public-pages.copulaai.com/#lab?task=jepa_arrange&word=JEPA&seed=3632321&mode=rgb&stack=1) or [replay the mouse test](experiments/letters/). The robot checks fresh RGB views, moves the upper letter aside and finds the hidden one again. This unscored extension uses two extra cameras. The compact policies and their published evaluations are unchanged.
 
 ## Separate tabletop experiment
