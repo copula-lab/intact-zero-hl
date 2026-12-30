@@ -4,7 +4,7 @@
 
 A **5,081-byte pure-Python policy** (`sim/policy.py`) solving **5 contact-driven bimanual AgileX PiPER tasks** in **MuJoCo 4.2.0** — no neural networks, no gradient descent, no demonstration data.
 
-Built by **Copula Lab** with **GPT-6.3 Astra** in response to [Jiayi Weng's *Beating Neural Nets with Code*](https://trinkle23897.github.io/beating-neural-nets/) (Heuristic Learning), inspired by [RoboParty's INTACT-Zero](https://roboparty.github.io/INTACT-Zero/).
+Built by **[Copula Lab](https://www.copulalab.com/)** with **GPT-6.3 Astra** in response to [Jiayi Weng's *Beating Neural Nets with Code*](https://trinkle23897.github.io/beating-neural-nets/) (Heuristic Learning), inspired by [RoboParty's INTACT-Zero](https://roboparty.github.io/INTACT-Zero/).
 
 ## What changed when we moved the cube?
 
@@ -33,6 +33,10 @@ We froze the policy and drew two disjoint sets of 500 fresh starts per task. The
 | Turn the right layer 90° | 500 / 500 | 500 / 500 |
 
 No solver warnings were recorded. The [reproduction kit](https://intact-zero-hl.public-pages.copulaai.com/lab/reproduce.zip) contains all individual records in `verification/full-cube/centered/records`. Results apply to these distributions and simulated state inputs.
+
+## Overlapping letters in the Playground
+
+[Try A stacked on P](https://intact-zero-hl.public-pages.copulaai.com/#lab?task=jepa_arrange&word=JEPA&seed=3632321&mode=rgb&stack=1) or [replay the mouse test](experiments/letters/). The robot checks fresh RGB views, moves the upper letter aside and finds the hidden one again. This unscored extension uses two extra cameras. The compact policies and their published evaluations are unchanged.
 
 ## Separate tabletop experiment
 
@@ -97,6 +101,7 @@ python sim/eval.py --task airpods_insert --seed 4872946492012544 --trials 1 --ou
 │   ├── cube_positions.py # Measured and fixed pose comparison
 │   ├── measured/        # Previous observed-position controller and results
 │   └── baseline/        # Original policy, frozen plan and report
+├── experiments/letters/ # RGB stack recovery and browser tests
 ├── experiments/cube/    # Six-face MuJoCo WASM experiment
 ├── assets/agilex_piper/ # Official MuJoCo Menagerie PiPER MJCF & MIT license
 ├── requirements.txt

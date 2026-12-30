@@ -1,0 +1,1594 @@
+[
+  {
+    "index": 0,
+    "test": "pair",
+    "word": "EE",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 1,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      0,
+      1
+    ],
+    "splits": [
+      [
+        0,
+        10.246,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 14.74,
+    "reason": null
+  },
+  {
+    "index": 1,
+    "test": "pair",
+    "word": "EE",
+    "top": 0,
+    "yaw": 0.18,
+    "dx": 0,
+    "initialVisible": 1,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      0,
+      1
+    ],
+    "splits": [
+      [
+        0,
+        10.283,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 14.74,
+    "reason": null
+  },
+  {
+    "index": 2,
+    "test": "pair",
+    "word": "EE",
+    "top": 1,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 1,
+    "firstPick": 1,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      1,
+      0
+    ],
+    "splits": [
+      [
+        1,
+        10.246,
+        false
+      ]
+    ],
+    "aligned": true,
+    "time": 10.11,
+    "reason": null
+  },
+  {
+    "index": 3,
+    "test": "pair",
+    "word": "EE",
+    "top": 1,
+    "yaw": 0.18,
+    "dx": 0,
+    "initialVisible": 1,
+    "firstPick": 1,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      1,
+      0
+    ],
+    "splits": [
+      [
+        1,
+        10.283,
+        false
+      ]
+    ],
+    "aligned": true,
+    "time": 10.11,
+    "reason": null
+  },
+  {
+    "index": 4,
+    "test": "pair",
+    "word": "JEPA",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 4,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "splits": [
+      [
+        0,
+        10.23,
+        false
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 5,
+    "test": "pair",
+    "word": "JEPA",
+    "top": 0,
+    "yaw": 0.18,
+    "dx": 0,
+    "initialVisible": 4,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "splits": [
+      [
+        0,
+        10.388,
+        false
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 6,
+    "test": "pair",
+    "word": "JEPA",
+    "top": 1,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 4,
+    "firstPick": 1,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "splits": [
+      [
+        1,
+        10.246,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 24,
+    "reason": null
+  },
+  {
+    "index": 7,
+    "test": "pair",
+    "word": "JEPA",
+    "top": 1,
+    "yaw": 0.18,
+    "dx": 0,
+    "initialVisible": 4,
+    "firstPick": 1,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "splits": [
+      [
+        1,
+        10.283,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 24,
+    "reason": null
+  },
+  {
+    "index": 8,
+    "test": "pair",
+    "word": "AA",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 1,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      0,
+      1
+    ],
+    "splits": [
+      [
+        0,
+        10.246,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 14.74,
+    "reason": null
+  },
+  {
+    "index": 9,
+    "test": "pair",
+    "word": "AA",
+    "top": 0,
+    "yaw": 0.18,
+    "dx": 0,
+    "initialVisible": 1,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      0,
+      1
+    ],
+    "splits": [
+      [
+        0,
+        10.375,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 14.74,
+    "reason": null
+  },
+  {
+    "index": 10,
+    "test": "pair",
+    "word": "AA",
+    "top": 1,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 1,
+    "firstPick": 1,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      1,
+      0
+    ],
+    "splits": [
+      [
+        1,
+        10.246,
+        false
+      ]
+    ],
+    "aligned": true,
+    "time": 10.11,
+    "reason": null
+  },
+  {
+    "index": 11,
+    "test": "pair",
+    "word": "AA",
+    "top": 1,
+    "yaw": 0.18,
+    "dx": 0,
+    "initialVisible": 1,
+    "firstPick": 1,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      1,
+      0
+    ],
+    "splits": [
+      [
+        1,
+        10.375,
+        false
+      ]
+    ],
+    "aligned": true,
+    "time": 10.11,
+    "reason": null
+  },
+  {
+    "index": 12,
+    "test": "pair",
+    "word": "PP",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 1,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      0,
+      1
+    ],
+    "splits": [
+      [
+        0,
+        10.23,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 14.74,
+    "reason": null
+  },
+  {
+    "index": 13,
+    "test": "pair",
+    "word": "PP",
+    "top": 0,
+    "yaw": 0.18,
+    "dx": 0,
+    "initialVisible": 1,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      0,
+      1
+    ],
+    "splits": [
+      [
+        0,
+        10.466,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 14.74,
+    "reason": null
+  },
+  {
+    "index": 14,
+    "test": "pair",
+    "word": "PP",
+    "top": 1,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 1,
+    "firstPick": 1,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      1,
+      0
+    ],
+    "splits": [
+      [
+        1,
+        10.23,
+        false
+      ]
+    ],
+    "aligned": true,
+    "time": 10.11,
+    "reason": null
+  },
+  {
+    "index": 15,
+    "test": "pair",
+    "word": "PP",
+    "top": 1,
+    "yaw": 0.18,
+    "dx": 0,
+    "initialVisible": 1,
+    "firstPick": 1,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      1,
+      0
+    ],
+    "splits": [
+      [
+        1,
+        10.466,
+        false
+      ]
+    ],
+    "aligned": true,
+    "time": 10.11,
+    "reason": null
+  },
+  {
+    "index": 16,
+    "test": "pair",
+    "word": "II",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 1,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      0,
+      1
+    ],
+    "splits": [
+      [
+        0,
+        10.23,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 14.74,
+    "reason": null
+  },
+  {
+    "index": 17,
+    "test": "pair",
+    "word": "II",
+    "top": 0,
+    "yaw": 0.18,
+    "dx": 0,
+    "initialVisible": 1,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      0,
+      1
+    ],
+    "splits": [
+      [
+        0,
+        10.253,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 14.74,
+    "reason": null
+  },
+  {
+    "index": 18,
+    "test": "pair",
+    "word": "II",
+    "top": 1,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 1,
+    "firstPick": 1,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      1,
+      0
+    ],
+    "splits": [
+      [
+        1,
+        10.23,
+        false
+      ]
+    ],
+    "aligned": true,
+    "time": 10.11,
+    "reason": null
+  },
+  {
+    "index": 19,
+    "test": "pair",
+    "word": "II",
+    "top": 1,
+    "yaw": 0.18,
+    "dx": 0,
+    "initialVisible": 1,
+    "firstPick": 1,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      1,
+      0
+    ],
+    "splits": [
+      [
+        1,
+        10.253,
+        false
+      ]
+    ],
+    "aligned": true,
+    "time": 10.11,
+    "reason": null
+  },
+  {
+    "index": 20,
+    "test": "pair",
+    "word": "CODE",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 3,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "splits": [
+      [
+        0,
+        10.23,
+        false
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 21,
+    "test": "pair",
+    "word": "CODE",
+    "top": 0,
+    "yaw": 0.18,
+    "dx": 0,
+    "initialVisible": 3,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "splits": [
+      [
+        0,
+        10.247,
+        false
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 22,
+    "test": "pair",
+    "word": "CODE",
+    "top": 1,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 3,
+    "firstPick": 1,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "splits": [
+      [
+        1,
+        10.23,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 24,
+    "reason": null
+  },
+  {
+    "index": 23,
+    "test": "pair",
+    "word": "CODE",
+    "top": 1,
+    "yaw": 0.18,
+    "dx": 0,
+    "initialVisible": 3,
+    "firstPick": 1,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "splits": [
+      [
+        1,
+        10.247,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 24,
+    "reason": null
+  },
+  {
+    "index": 24,
+    "test": "drag",
+    "word": "AA",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 2,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "droppedOn": [
+      [
+        -39.847,
+        -112.371,
+        14.993
+      ],
+      [
+        -39.489,
+        -111.15,
+        4.994
+      ]
+    ],
+    "twoFingerLifts": [
+      0,
+      1
+    ],
+    "splits": [
+      [
+        0,
+        10,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 25,
+    "test": "drag",
+    "word": "PP",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 2,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "droppedOn": [
+      [
+        -39.781,
+        -113.113,
+        14.995
+      ],
+      [
+        -39.438,
+        -111.315,
+        4.996
+      ]
+    ],
+    "twoFingerLifts": [
+      0,
+      1
+    ],
+    "splits": [
+      [
+        0,
+        10,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 26,
+    "test": "drag",
+    "word": "II",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 2,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "droppedOn": [
+      [
+        -39.711,
+        -112.993,
+        14.994
+      ],
+      [
+        -39.497,
+        -111.191,
+        4.996
+      ]
+    ],
+    "twoFingerLifts": [
+      0,
+      1
+    ],
+    "splits": [
+      [
+        0,
+        10,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 27,
+    "test": "drag",
+    "word": "JJ",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 2,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "droppedOn": [
+      [
+        -39.864,
+        -113.005,
+        14.992
+      ],
+      [
+        -39.486,
+        -111.105,
+        4.995
+      ]
+    ],
+    "twoFingerLifts": [
+      0,
+      1
+    ],
+    "splits": [
+      [
+        0,
+        10.018,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 28,
+    "test": "drag",
+    "word": "EE",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 2,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "droppedOn": [
+      [
+        -39.932,
+        -112.383,
+        14.994
+      ],
+      [
+        -39.501,
+        -111.145,
+        4.996
+      ]
+    ],
+    "twoFingerLifts": [
+      0,
+      1
+    ],
+    "splits": [
+      [
+        0,
+        10,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 29,
+    "test": "drag",
+    "word": "JEPA",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 4,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "droppedOn": [
+      [
+        -118.671,
+        -113.055,
+        14.996
+      ],
+      [
+        -118.495,
+        -111.204,
+        4.996
+      ]
+    ],
+    "twoFingerLifts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "splits": [
+      [
+        0,
+        10,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 28.63,
+    "reason": null
+  },
+  {
+    "index": 30,
+    "test": "drag",
+    "word": "CODE",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 4,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "droppedOn": [
+      [
+        -118.691,
+        -112.899,
+        14.996
+      ],
+      [
+        -118.441,
+        -111.112,
+        4.996
+      ]
+    ],
+    "twoFingerLifts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "splits": [
+      [
+        0,
+        10,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 28.63,
+    "reason": null
+  },
+  {
+    "index": 31,
+    "test": "drag",
+    "word": "EP",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 2,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "droppedOn": [
+      [
+        -40.029,
+        -112.335,
+        14.994
+      ],
+      [
+        -39.535,
+        -111.095,
+        4.995
+      ]
+    ],
+    "twoFingerLifts": [
+      0,
+      1
+    ],
+    "splits": [
+      [
+        0,
+        10,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 32,
+    "test": "drag",
+    "word": "PE",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 2,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "droppedOn": [
+      [
+        -39.774,
+        -112.96,
+        14.99
+      ],
+      [
+        -39.48,
+        -111.186,
+        4.996
+      ]
+    ],
+    "twoFingerLifts": [
+      0,
+      1
+    ],
+    "splits": [
+      [
+        0,
+        10,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 33,
+    "test": "drag",
+    "word": "RR",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 2,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "droppedOn": [
+      [
+        -39.83,
+        -113.121,
+        14.994
+      ],
+      [
+        -39.446,
+        -111.267,
+        4.995
+      ]
+    ],
+    "twoFingerLifts": [
+      0,
+      1
+    ],
+    "splits": [
+      [
+        0,
+        10,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 34,
+    "test": "offset",
+    "word": "JEPA",
+    "top": 3,
+    "yaw": 0,
+    "dx": 0.007,
+    "initialVisible": 4,
+    "firstPick": 3,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      3,
+      1,
+      2
+    ],
+    "splits": [
+      [
+        3,
+        10.246,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 35,
+    "test": "offset",
+    "word": "JEPA",
+    "top": 3,
+    "yaw": 2.941592653589793,
+    "dx": 0.007,
+    "initialVisible": 3,
+    "firstPick": 3,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      3,
+      1,
+      2
+    ],
+    "splits": [
+      [
+        3,
+        10.246,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 36,
+    "test": "offset",
+    "word": "JEPA",
+    "top": 3,
+    "yaw": 3.141592653589793,
+    "dx": 0.007,
+    "initialVisible": 3,
+    "firstPick": 3,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      3,
+      1,
+      2
+    ],
+    "splits": [
+      [
+        3,
+        10.246,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 37,
+    "test": "offset",
+    "word": "JEPA",
+    "top": 3,
+    "yaw": 3.3415926535897933,
+    "dx": 0.007,
+    "initialVisible": 3,
+    "firstPick": 3,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      3,
+      1,
+      2
+    ],
+    "splits": [
+      [
+        3,
+        10.246,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 38,
+    "test": "offset",
+    "word": "JEPA",
+    "top": 3,
+    "yaw": 0,
+    "dx": 0.012,
+    "initialVisible": 4,
+    "firstPick": 3,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      3,
+      1,
+      2
+    ],
+    "splits": [
+      [
+        3,
+        10.246,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 39,
+    "test": "offset",
+    "word": "JEPA",
+    "top": 3,
+    "yaw": 2.941592653589793,
+    "dx": 0.012,
+    "initialVisible": 3,
+    "firstPick": 3,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      3,
+      1,
+      2
+    ],
+    "splits": [
+      [
+        3,
+        10.246,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 40,
+    "test": "offset",
+    "word": "JEPA",
+    "top": 3,
+    "yaw": 3.141592653589793,
+    "dx": 0.012,
+    "initialVisible": 3,
+    "firstPick": 3,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      3,
+      1,
+      2
+    ],
+    "splits": [
+      [
+        3,
+        10.246,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 41,
+    "test": "offset",
+    "word": "JEPA",
+    "top": 3,
+    "yaw": 3.3415926535897933,
+    "dx": 0.012,
+    "initialVisible": 3,
+    "firstPick": 3,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      3,
+      1,
+      2
+    ],
+    "splits": [
+      [
+        3,
+        10.246,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 42,
+    "test": "offset",
+    "word": "JEPA",
+    "top": 3,
+    "yaw": 0,
+    "dx": 0.02,
+    "initialVisible": 4,
+    "firstPick": 3,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      3,
+      1,
+      2
+    ],
+    "splits": [
+      [
+        3,
+        10.246,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 43,
+    "test": "offset",
+    "word": "JEPA",
+    "top": 3,
+    "yaw": 2.941592653589793,
+    "dx": 0.02,
+    "initialVisible": 3,
+    "firstPick": 3,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      3,
+      1,
+      2
+    ],
+    "splits": [
+      [
+        3,
+        10.246,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 44,
+    "test": "offset",
+    "word": "JEPA",
+    "top": 3,
+    "yaw": 3.141592653589793,
+    "dx": 0.02,
+    "initialVisible": 3,
+    "firstPick": 3,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      3,
+      1,
+      2
+    ],
+    "splits": [
+      [
+        3,
+        10.246,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 45,
+    "test": "offset",
+    "word": "JEPA",
+    "top": 3,
+    "yaw": 3.3415926535897933,
+    "dx": 0.02,
+    "initialVisible": 3,
+    "firstPick": 3,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      3,
+      1,
+      2
+    ],
+    "splits": [
+      [
+        3,
+        10.246,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 46,
+    "test": "partial",
+    "word": "EE",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 1,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 90,
+    "unsafe": false,
+    "twoFingerLifts": [
+      0,
+      1
+    ],
+    "splits": [
+      [
+        0,
+        10,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 16.04,
+    "reason": null
+  },
+  {
+    "index": 47,
+    "test": "blank",
+    "word": "EE",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [],
+    "splits": [],
+    "aligned": false,
+    "time": 0,
+    "reason": "Markers obscured"
+  },
+  {
+    "index": 48,
+    "test": "original",
+    "word": "EE",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 2,
+    "firstPick": 0,
+    "misses": 17,
+    "held": 0,
+    "unsafe": false,
+    "droppedOn": [
+      [
+        -39.932,
+        -112.383,
+        14.994
+      ],
+      [
+        -39.501,
+        -111.145,
+        4.996
+      ]
+    ],
+    "twoFingerLifts": [
+      0
+    ],
+    "splits": [],
+    "aligned": false,
+    "time": 50,
+    "reason": "Time limit"
+  },
+  {
+    "index": 49,
+    "test": "preset",
+    "word": "JEPA",
+    "top": 3,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 3,
+    "firstPick": 3,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      3,
+      1,
+      2
+    ],
+    "splits": [
+      [
+        3,
+        10.246,
+        true
+      ]
+    ],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 50,
+    "test": "clear",
+    "word": "JEPA",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 4,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "splits": [],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 51,
+    "test": "clear",
+    "word": "CODE",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 4,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "splits": [],
+    "aligned": true,
+    "time": 19.37,
+    "reason": null
+  },
+  {
+    "index": 52,
+    "test": "clear",
+    "word": "HELLO",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 5,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "splits": [],
+    "aligned": true,
+    "time": 24,
+    "reason": null
+  },
+  {
+    "index": 53,
+    "test": "clear",
+    "word": "COPULA",
+    "top": 0,
+    "yaw": 0,
+    "dx": 0,
+    "initialVisible": 6,
+    "firstPick": 0,
+    "misses": 0,
+    "held": 0,
+    "unsafe": false,
+    "twoFingerLifts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "splits": [],
+    "aligned": true,
+    "time": 28.63,
+    "reason": null
+  }
+]

@@ -1,0 +1,470 @@
+{
+  "baselineCommit": "1486e01367af35d663b88aeab7561d2bb617a713",
+  "columns": [
+    "simulation_time",
+    "phase",
+    "placed",
+    "visible",
+    "state",
+    "latest_event"
+  ],
+  "baseline": {
+    "seed": 3632321,
+    "samples": [
+      [
+        "00:14.540",
+        "Approach",
+        "3 / 4",
+        "4 / 4 pairs",
+        "Paused",
+        "14.39s\nApproaching A"
+      ],
+      [
+        "00:15.420",
+        "Lower",
+        "2 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "14.62s\nLetter moved off target"
+      ],
+      [
+        "00:16.320",
+        "Lift",
+        "2 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "15.46s\nGripping A"
+      ],
+      [
+        "00:16.420",
+        "Transfer",
+        "2 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "15.46s\nGripping A"
+      ],
+      [
+        "00:17.260",
+        "Place",
+        "2 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "16.42s\nDragging P"
+      ],
+      [
+        "00:17.640",
+        "Release",
+        "2 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "17.57s\nReleasing A"
+      ],
+      [
+        "00:18.490",
+        "Return",
+        "1 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "17.71s\nLetter moved off target"
+      ],
+      [
+        "00:18.980",
+        "Return",
+        "1 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "17.71s\nLetter moved off target"
+      ],
+      [
+        "00:19.010",
+        "Return",
+        "1 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "17.71s\nLetter moved off target"
+      ],
+      [
+        "00:19.150",
+        "Approach",
+        "1 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "19.02s\nApproaching E"
+      ],
+      [
+        "00:24.000",
+        "Approach",
+        "2 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "23.65s\nApproaching P"
+      ],
+      [
+        "00:32.798",
+        "Grasp",
+        "2 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "32.58s\nGripping P"
+      ],
+      [
+        "00:50.000",
+        "Retry",
+        "2 / 4",
+        "3 / 4 pairs",
+        "Miss",
+        "50.00s\nTime limit"
+      ]
+    ],
+    "errors": [],
+    "dragLog": [
+      "17.71s\nLetter moved off target",
+      "17.64s\nDragging E",
+      "17.57s\nReleasing A",
+      "16.42s\nDragging P",
+      "15.46s\nGripping A",
+      "14.62s\nLetter moved off target",
+      "14.54s\nDragging P",
+      "14.39s\nApproaching A",
+      "12.94s\nReleasing P",
+      "12.88s\n3 of 4 aligned",
+      "10.83s\nGripping P",
+      "9.76s\nApproaching P",
+      "8.31s\nReleasing E",
+      "8.25s\n2 of 4 aligned",
+      "6.20s\nGripping E",
+      "5.13s\nApproaching E",
+      "3.68s\nReleasing J",
+      "3.62s\n1 of 4 aligned",
+      "1.57s\nGripping J",
+      "0.00s\nApproaching J",
+      "0.00s\nTarget word · JEPA"
+    ],
+    "log": [
+      "50.00s\nTime limit",
+      "49.83s\nApproaching P",
+      "48.73s\nReplanning the grasp",
+      "48.28s\nGripping P",
+      "47.21s\nApproaching P",
+      "46.11s\nReplanning the grasp",
+      "45.67s\nGripping P",
+      "44.60s\nApproaching P",
+      "43.50s\nReplanning the grasp",
+      "43.05s\nGripping P",
+      "41.98s\nApproaching P",
+      "40.88s\nReplanning the grasp",
+      "40.43s\nGripping P",
+      "39.36s\nApproaching P",
+      "38.26s\nReplanning the grasp",
+      "37.81s\nGripping P",
+      "36.74s\nApproaching P",
+      "35.64s\nReplanning the grasp",
+      "35.19s\nGripping P",
+      "34.12s\nApproaching P",
+      "33.02s\nReplanning the grasp",
+      "32.58s\nGripping P",
+      "31.51s\nApproaching P",
+      "30.41s\nReplanning the grasp"
+    ],
+    "result": "Miss",
+    "collision": false
+  },
+  "recovery": {
+    "seed": 3632321,
+    "collision": false,
+    "samples": [
+      [
+        "00:14.540",
+        "Approach",
+        "3 / 4",
+        "4 / 4 pairs",
+        "Paused",
+        "14.39s\nApproaching A"
+      ],
+      [
+        "00:15.420",
+        "Lower",
+        "2 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "14.62s\nLetter moved off target"
+      ],
+      [
+        "00:16.320",
+        "Lift",
+        "2 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "15.46s\nGripping A"
+      ],
+      [
+        "00:16.420",
+        "Transfer",
+        "2 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "15.46s\nGripping A"
+      ],
+      [
+        "00:17.260",
+        "Place",
+        "2 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "16.42s\nDragging P"
+      ],
+      [
+        "00:17.640",
+        "Release",
+        "2 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "17.57s\nReleasing A"
+      ],
+      [
+        "00:18.490",
+        "Return",
+        "1 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "17.71s\nLetter moved off target"
+      ],
+      [
+        "00:18.980",
+        "Return",
+        "1 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "17.71s\nLetter moved off target"
+      ],
+      [
+        "00:19.010",
+        "Return",
+        "1 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "17.71s\nLetter moved off target"
+      ],
+      [
+        "00:19.150",
+        "Approach",
+        "1 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "19.02s\nApproaching A"
+      ],
+      [
+        "00:24.000",
+        "Approach",
+        "1 / 4",
+        "4 / 4 pairs",
+        "Paused",
+        "23.65s\nApproaching E"
+      ],
+      [
+        "00:32.798",
+        "Return",
+        "3 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "31.46s\nReleasing P"
+      ],
+      [
+        "00:37.890",
+        "Done",
+        "4 / 4",
+        "4 / 4 pairs",
+        "Done",
+        "37.89s\nReleased and settled"
+      ]
+    ],
+    "errors": [],
+    "dragLog": [
+      "17.71s\nLetter moved off target",
+      "17.64s\nDragging E",
+      "17.57s\nReleasing A",
+      "16.42s\nDragging P",
+      "15.46s\nGripping A",
+      "14.62s\nLetter moved off target",
+      "14.54s\nDragging P",
+      "14.39s\nApproaching A",
+      "12.94s\nReleasing P",
+      "12.88s\n3 of 4 aligned",
+      "10.83s\nGripping P",
+      "9.76s\nApproaching P",
+      "8.31s\nReleasing E",
+      "8.25s\n2 of 4 aligned",
+      "6.20s\nGripping E",
+      "5.13s\nApproaching E",
+      "3.68s\nReleasing J",
+      "3.62s\n1 of 4 aligned",
+      "1.57s\nGripping J",
+      "0.00s\nApproaching J",
+      "0.00s\nTarget word · JEPA"
+    ],
+    "log": [
+      "37.89s\nReleased and settled",
+      "36.09s\nReleasing A",
+      "36.03s\n4 of 4 aligned",
+      "33.98s\nGripping A",
+      "32.91s\nApproaching A",
+      "31.46s\nReleasing P",
+      "31.40s\n3 of 4 aligned",
+      "29.35s\nGripping P",
+      "28.28s\nApproaching P",
+      "26.83s\nReleasing E",
+      "26.77s\n2 of 4 aligned",
+      "24.72s\nGripping E",
+      "23.65s\nApproaching E",
+      "22.20s\nReleasing A",
+      "20.09s\nGripping A",
+      "19.02s\nApproaching A",
+      "19.02s\nA on top · 10 mm higher · setting aside",
+      "17.71s\nLetter moved off target",
+      "17.64s\nDragging E",
+      "17.57s\nReleasing A",
+      "16.42s\nDragging P",
+      "15.46s\nGripping A",
+      "14.62s\nLetter moved off target",
+      "14.54s\nDragging P"
+    ],
+    "result": "Done"
+  },
+  "collision": {
+    "seed": 3632321,
+    "collision": true,
+    "samples": [
+      [
+        "00:14.540",
+        "Approach",
+        "3 / 4",
+        "4 / 4 pairs",
+        "Paused",
+        "14.39s\nApproaching A"
+      ],
+      [
+        "00:15.700",
+        "Grasp",
+        "1 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "15.46s\nGripping A"
+      ],
+      [
+        "00:16.420",
+        "Transfer",
+        "1 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "15.46s\nGripping A"
+      ],
+      [
+        "00:17.200",
+        "Place",
+        "0 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "16.47s\nLetter moved off target"
+      ],
+      [
+        "00:18.590",
+        "Return",
+        "0 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "17.57s\nReleasing A"
+      ],
+      [
+        "00:19.010",
+        "Return",
+        "0 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "17.57s\nReleasing A"
+      ],
+      [
+        "00:19.150",
+        "Approach",
+        "0 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "19.02s\nApproaching A"
+      ],
+      [
+        "00:24.000",
+        "Approach",
+        "0 / 4",
+        "4 / 4 pairs",
+        "Paused",
+        "23.65s\nApproaching E"
+      ],
+      [
+        "00:32.798",
+        "Return",
+        "2 / 4",
+        "3 / 4 pairs",
+        "Paused",
+        "31.46s\nReleasing J"
+      ],
+      [
+        "00:42.520",
+        "Done",
+        "4 / 4",
+        "4 / 4 pairs",
+        "Done",
+        "42.52s\nReleased and settled"
+      ]
+    ],
+    "errors": [],
+    "dragLog": [
+      "17.57s\nReleasing A",
+      "16.47s\nLetter moved off target",
+      "16.42s\nDragging P",
+      "15.46s\nGripping A",
+      "14.99s\nLetter moved off target",
+      "14.61s\nLetter moved off target",
+      "14.54s\nDragging E",
+      "14.39s\nApproaching A",
+      "12.94s\nReleasing P",
+      "12.88s\n3 of 4 aligned",
+      "10.83s\nGripping P",
+      "9.76s\nApproaching P",
+      "8.31s\nReleasing E",
+      "8.25s\n2 of 4 aligned",
+      "6.20s\nGripping E",
+      "5.13s\nApproaching E",
+      "3.68s\nReleasing J",
+      "3.62s\n1 of 4 aligned",
+      "1.57s\nGripping J",
+      "0.00s\nApproaching J",
+      "0.00s\nTarget word · JEPA"
+    ],
+    "log": [
+      "42.52s\nReleased and settled",
+      "40.72s\nReleasing A",
+      "40.66s\n4 of 4 aligned",
+      "38.61s\nGripping A",
+      "37.54s\nApproaching A",
+      "36.09s\nReleasing P",
+      "36.03s\n3 of 4 aligned",
+      "33.98s\nGripping P",
+      "32.91s\nApproaching P",
+      "31.46s\nReleasing J",
+      "31.40s\n2 of 4 aligned",
+      "29.35s\nGripping J",
+      "28.28s\nApproaching J",
+      "26.83s\nReleasing E",
+      "26.77s\n1 of 4 aligned",
+      "24.72s\nGripping E",
+      "23.65s\nApproaching E",
+      "22.20s\nReleasing A",
+      "20.09s\nGripping A",
+      "19.02s\nApproaching A",
+      "19.02s\nA on top · 10 mm higher · setting aside",
+      "17.57s\nReleasing A",
+      "16.47s\nLetter moved off target",
+      "16.42s\nDragging P"
+    ],
+    "result": "Done"
+  }
+}
