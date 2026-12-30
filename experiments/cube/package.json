@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node test-solve.mjs",
+    "test": "node test-solve.mjs && node test-alignment.mjs",
     "demo": "node run-cube.mjs"
   },
   "dependencies": {

@@ -30,6 +30,31 @@ function reach(j,x,y,z,roll=0){
   if(j)q[5]+=q[0]
   return q
 }
+// A horizontal grasp has an independent heading. Solve for the wrist
+// centre, then use the last three joints to keep both pads parallel
+// to the observed cube faces. The 1.4165 mm joint offset rotates with
+// axis 5, so update its direction as the wrist-centre estimate converges.
+function sidePickup([X,Y,Z,A],x,y,z,heading){
+  const hx=cos(heading),hy=sin(heading)
+  const dx=x-X-.219*hx,dy=y-Y-.219*hy,dz=z-Z-.123
+  let tx=-hy,ty=hx,tz=0,q
+  for(let k=0;k<3;k++){
+    const rx=dx-.0014165*tx,ry=dy-.0014165*ty,h=dz-.0014165*tz
+    const a=atan2(ry,rx),r=Math.hypot(rx,ry),b=.285031,c=.251714
+    const t=Math.acos(Math.min(1,(r*r+h*h-b*b-c*c)/(2*b*c)))
+    const u=PI-.10095-atan2(h,r)-atan2(c*sin(t),b+c*cos(t))
+    const v=t-PI+.27567
+    const pitch=u+v-.08725,delta=heading-a
+    const swivel=atan2(-sin(delta),sin(pitch)*cos(delta))
+    const bend=-Math.acos(cos(pitch)*cos(delta))
+    const lateral=cos(swivel),radial=sin(pitch)*sin(swivel)
+    tx=cos(a)*radial-sin(a)*lateral
+    ty=sin(a)*radial+cos(a)*lateral
+    tz=cos(pitch)*sin(swivel)
+    q=[wrap(a-A),u,v,swivel,bend,-atan2(tz,ty*hx-tx*hy)]
+  }
+  return q
+}
 const home=[reach(0,-.085,0,.126),reach(1,.095,0,.167)]
 const world=(M,n)=>[0,3,6].map(i=>M[i]*n[0]+M[i+1]*n[1]+M[i+2]*n[2])
 
@@ -64,10 +89,18 @@ function controller(moves){
     const layer=(label,n,h,grip,r)=>go(label,n,tool,finger(h,r),grip)
     const pre=hold?-offset:0
     let post=0
-    if(hold)body('approach',150,.114,open,pre)
-    else go('approach',165,0,reach(0,x-.048,y,.046),open)
-    body('align',128,z,open,pre)
-    body('grasp',100,z,closed,pre)
+    if(hold){
+      body('approach',150,.114,open,pre)
+      body('align',128,z,open,pre)
+      body('grasp',100,z,closed,pre)
+    }else{
+      const direction=atan2(heading[1],heading[0])
+      const pickup=sidePickup(bases[0],x,y,z+.0038,direction)
+      const approach=sidePickup(bases[0],x-.048*cos(direction),y-.048*sin(direction),.046,direction)
+      go('approach',165,0,approach,open)
+      go('align',128,0,pickup,open)
+      go('grasp',100,0,pickup,closed)
+    }
     body('lift',205,high,closed,0)
     if(orient){
       post=orient===2?3.124:orient===-2?-3.124:orient*Q

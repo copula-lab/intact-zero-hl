@@ -1,0 +1,1032 @@
+{
+  "summary": {
+    "grid": 27,
+    "filmed": 2,
+    "masked": 2,
+    "peakErrorDeg": 0.04066,
+    "maxPadOffsetMm": 0.20917,
+    "minNormalN": 2.58326,
+    "turns": 74
+  },
+  "rows": [
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        -25,
+        -25,
+        -6
+      ],
+      "at720ms": {
+        "cubeDeg": -6.00643,
+        "jawDeg": -6.01482,
+        "errorDeg": 0.00839,
+        "padOffsetMm": [
+          0.14261,
+          0.15241
+        ],
+        "normalN": [
+          2.91869,
+          2.74755
+        ],
+        "loadOffsetMm": [
+          0.0468,
+          2.01433
+        ]
+      },
+      "peakErrorDeg": 0.00956,
+      "maxPadOffsetMm": 0.15425,
+      "minNormalN": 2.74102,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        -25,
+        -25,
+        0
+      ],
+      "at720ms": {
+        "cubeDeg": 0.00431,
+        "jawDeg": 0.00038,
+        "errorDeg": 0.00393,
+        "padOffsetMm": [
+          0.13744,
+          0.14202
+        ],
+        "normalN": [
+          2.84401,
+          2.82179
+        ],
+        "loadOffsetMm": [
+          -1.72059,
+          0.19768
+        ]
+      },
+      "peakErrorDeg": 0.00414,
+      "maxPadOffsetMm": 0.14301,
+      "minNormalN": 2.82179,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        -25,
+        -25,
+        6
+      ],
+      "at720ms": {
+        "cubeDeg": 5.98782,
+        "jawDeg": 6.02207,
+        "errorDeg": 0.03424,
+        "padOffsetMm": [
+          0.18826,
+          0.14825
+        ],
+        "normalN": [
+          2.70178,
+          2.96261
+        ],
+        "loadOffsetMm": [
+          -0.84959,
+          -0.26967
+        ]
+      },
+      "peakErrorDeg": 0.03487,
+      "maxPadOffsetMm": 0.1896,
+      "minNormalN": 2.69538,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        -25,
+        0,
+        -6
+      ],
+      "at720ms": {
+        "cubeDeg": -6.0037,
+        "jawDeg": -6.02678,
+        "errorDeg": 0.02307,
+        "padOffsetMm": [
+          0.14829,
+          0.17525
+        ],
+        "normalN": [
+          3.00157,
+          2.66526
+        ],
+        "loadOffsetMm": [
+          -0.12382,
+          2.26095
+        ]
+      },
+      "peakErrorDeg": 0.02471,
+      "maxPadOffsetMm": 0.1773,
+      "minNormalN": 2.64201,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        -25,
+        0,
+        0
+      ],
+      "at720ms": {
+        "cubeDeg": -0.00965,
+        "jawDeg": -0.01118,
+        "errorDeg": 0.00153,
+        "padOffsetMm": [
+          0.14406,
+          0.14585
+        ],
+        "normalN": [
+          2.91794,
+          2.74836
+        ],
+        "loadOffsetMm": [
+          0.13104,
+          1.98868
+        ]
+      },
+      "peakErrorDeg": 0.00208,
+      "maxPadOffsetMm": 0.14722,
+      "minNormalN": 2.73624,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        -25,
+        0,
+        6
+      ],
+      "at720ms": {
+        "cubeDeg": 5.99337,
+        "jawDeg": 6.01311,
+        "errorDeg": 0.01974,
+        "padOffsetMm": [
+          0.16191,
+          0.13886
+        ],
+        "normalN": [
+          2.76525,
+          2.89976
+        ],
+        "loadOffsetMm": [
+          -1.18495,
+          -0.10436
+        ]
+      },
+      "peakErrorDeg": 0.02037,
+      "maxPadOffsetMm": 0.16336,
+      "minNormalN": 2.76167,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        -25,
+        25,
+        -6
+      ],
+      "at720ms": {
+        "cubeDeg": -5.99441,
+        "jawDeg": -6.03324,
+        "errorDeg": 0.03883,
+        "padOffsetMm": [
+          0.16175,
+          0.20712
+        ],
+        "normalN": [
+          3.04397,
+          2.62303
+        ],
+        "loadOffsetMm": [
+          -0.29515,
+          2.56075
+        ]
+      },
+      "peakErrorDeg": 0.04066,
+      "maxPadOffsetMm": 0.20917,
+      "minNormalN": 2.58326,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        -25,
+        25,
+        0
+      ],
+      "at720ms": {
+        "cubeDeg": -0.01421,
+        "jawDeg": -0.01316,
+        "errorDeg": 0.00105,
+        "padOffsetMm": [
+          0.14351,
+          0.14228
+        ],
+        "normalN": [
+          2.91469,
+          2.75157
+        ],
+        "loadOffsetMm": [
+          0.16525,
+          1.87975
+        ]
+      },
+      "peakErrorDeg": 0.00219,
+      "maxPadOffsetMm": 0.14408,
+      "minNormalN": 2.73994,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        -25,
+        25,
+        6
+      ],
+      "at720ms": {
+        "cubeDeg": 5.99964,
+        "jawDeg": 6.00462,
+        "errorDeg": 0.00498,
+        "padOffsetMm": [
+          0.14342,
+          0.1376
+        ],
+        "normalN": [
+          2.82025,
+          2.84531
+        ],
+        "loadOffsetMm": [
+          -1.51799,
+          0.07904
+        ]
+      },
+      "peakErrorDeg": 0.00543,
+      "maxPadOffsetMm": 0.14474,
+      "minNormalN": 2.81374,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        0,
+        -25,
+        -6
+      ],
+      "at720ms": {
+        "cubeDeg": -6.00432,
+        "jawDeg": -6.01172,
+        "errorDeg": 0.0074,
+        "padOffsetMm": [
+          0.10063,
+          0.10928
+        ],
+        "normalN": [
+          2.89887,
+          2.76721
+        ],
+        "loadOffsetMm": [
+          0.01658,
+          1.96075
+        ]
+      },
+      "peakErrorDeg": 0.00862,
+      "maxPadOffsetMm": 0.11106,
+      "minNormalN": 2.76019,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        0,
+        -25,
+        0
+      ],
+      "at720ms": {
+        "cubeDeg": 0.00423,
+        "jawDeg": 0.00013,
+        "errorDeg": 0.0041,
+        "padOffsetMm": [
+          0.09337,
+          0.09815
+        ],
+        "normalN": [
+          2.8443,
+          2.82149
+        ],
+        "loadOffsetMm": [
+          -1.76457,
+          0.15581
+        ]
+      },
+      "peakErrorDeg": 0.00434,
+      "maxPadOffsetMm": 0.09903,
+      "minNormalN": 2.82015,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        0,
+        -25,
+        6
+      ],
+      "at720ms": {
+        "cubeDeg": 5.98657,
+        "jawDeg": 6.02031,
+        "errorDeg": 0.03374,
+        "padOffsetMm": [
+          0.14692,
+          0.1075
+        ],
+        "normalN": [
+          2.70792,
+          2.95654
+        ],
+        "loadOffsetMm": [
+          -0.91286,
+          -0.30537
+        ]
+      },
+      "peakErrorDeg": 0.03454,
+      "maxPadOffsetMm": 0.14829,
+      "minNormalN": 2.69339,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        0,
+        0,
+        -6
+      ],
+      "at720ms": {
+        "cubeDeg": -6.00267,
+        "jawDeg": -6.02404,
+        "errorDeg": 0.02137,
+        "padOffsetMm": [
+          0.10811,
+          0.13308
+        ],
+        "normalN": [
+          2.98918,
+          2.67757
+        ],
+        "loadOffsetMm": [
+          -0.14485,
+          2.20406
+        ]
+      },
+      "peakErrorDeg": 0.02291,
+      "maxPadOffsetMm": 0.13496,
+      "minNormalN": 2.63414,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        0,
+        0,
+        0
+      ],
+      "at720ms": {
+        "cubeDeg": -0.01968,
+        "jawDeg": -0.02059,
+        "errorDeg": 0.00091,
+        "padOffsetMm": [
+          0.10111,
+          0.10217
+        ],
+        "normalN": [
+          2.99301,
+          2.67389
+        ],
+        "loadOffsetMm": [
+          0.09504,
+          1.93047
+        ]
+      },
+      "peakErrorDeg": 0.00132,
+      "maxPadOffsetMm": 0.1033,
+      "minNormalN": 2.65306,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        0,
+        0,
+        6
+      ],
+      "at720ms": {
+        "cubeDeg": 5.99422,
+        "jawDeg": 6.01395,
+        "errorDeg": 0.01973,
+        "padOffsetMm": [
+          0.11967,
+          0.09662
+        ],
+        "normalN": [
+          2.75124,
+          2.91364
+        ],
+        "loadOffsetMm": [
+          -1.22522,
+          -0.14604
+        ]
+      },
+      "peakErrorDeg": 0.02033,
+      "maxPadOffsetMm": 0.12097,
+      "minNormalN": 2.74298,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        0,
+        25,
+        -6
+      ],
+      "at720ms": {
+        "cubeDeg": -5.99294,
+        "jawDeg": -6.02877,
+        "errorDeg": 0.03583,
+        "padOffsetMm": [
+          0.12288,
+          0.16473
+        ],
+        "normalN": [
+          3.02193,
+          2.64496
+        ],
+        "loadOffsetMm": [
+          -0.30173,
+          2.48822
+        ]
+      },
+      "peakErrorDeg": 0.03752,
+      "maxPadOffsetMm": 0.16657,
+      "minNormalN": 2.58936,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        0,
+        25,
+        0
+      ],
+      "at720ms": {
+        "cubeDeg": -0.01288,
+        "jawDeg": -0.01013,
+        "errorDeg": 0.00275,
+        "padOffsetMm": [
+          0.1009,
+          0.09769
+        ],
+        "normalN": [
+          2.89473,
+          2.77138
+        ],
+        "loadOffsetMm": [
+          0.14408,
+          1.81151
+        ]
+      },
+      "peakErrorDeg": 0.00386,
+      "maxPadOffsetMm": 0.10138,
+      "minNormalN": 2.76529,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        0,
+        25,
+        6
+      ],
+      "at720ms": {
+        "cubeDeg": 5.99908,
+        "jawDeg": 6.00493,
+        "errorDeg": 0.00585,
+        "padOffsetMm": [
+          0.10025,
+          0.09341
+        ],
+        "normalN": [
+          2.81508,
+          2.85041
+        ],
+        "loadOffsetMm": [
+          -1.53828,
+          0.02359
+        ]
+      },
+      "peakErrorDeg": 0.00631,
+      "maxPadOffsetMm": 0.10149,
+      "minNormalN": 2.81352,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        25,
+        -25,
+        -6
+      ],
+      "at720ms": {
+        "cubeDeg": -6.0013,
+        "jawDeg": -6.00709,
+        "errorDeg": 0.00579,
+        "padOffsetMm": [
+          0.05442,
+          0.06118
+        ],
+        "normalN": [
+          2.87144,
+          2.79444
+        ],
+        "loadOffsetMm": [
+          -0.01037,
+          1.89781
+        ]
+      },
+      "peakErrorDeg": 0.00691,
+      "maxPadOffsetMm": 0.06277,
+      "minNormalN": 2.78256,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        25,
+        -25,
+        0
+      ],
+      "at720ms": {
+        "cubeDeg": 0.00407,
+        "jawDeg": -0.00003,
+        "errorDeg": 0.0041,
+        "padOffsetMm": [
+          0.0452,
+          0.04999
+        ],
+        "normalN": [
+          2.84269,
+          2.82307
+        ],
+        "loadOffsetMm": [
+          -1.79906,
+          0.1075
+        ]
+      },
+      "peakErrorDeg": 0.00434,
+      "maxPadOffsetMm": 0.05075,
+      "minNormalN": 2.81694,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        25,
+        -25,
+        6
+      ],
+      "at720ms": {
+        "cubeDeg": 5.98447,
+        "jawDeg": 6.01634,
+        "errorDeg": 0.03187,
+        "padOffsetMm": [
+          0.10138,
+          0.06416
+        ],
+        "normalN": [
+          2.71942,
+          2.94512
+        ],
+        "loadOffsetMm": [
+          -1.02117,
+          -0.32705
+        ]
+      },
+      "peakErrorDeg": 0.03254,
+      "maxPadOffsetMm": 0.10257,
+      "minNormalN": 2.68746,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        25,
+        0,
+        -6
+      ],
+      "at720ms": {
+        "cubeDeg": -6.00162,
+        "jawDeg": -6.02036,
+        "errorDeg": 0.01875,
+        "padOffsetMm": [
+          0.06324,
+          0.08514
+        ],
+        "normalN": [
+          2.97525,
+          2.69138
+        ],
+        "loadOffsetMm": [
+          -0.15867,
+          2.14147
+        ]
+      },
+      "peakErrorDeg": 0.02021,
+      "maxPadOffsetMm": 0.08679,
+      "minNormalN": 2.64095,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        25,
+        0,
+        0
+      ],
+      "at720ms": {
+        "cubeDeg": -0.01451,
+        "jawDeg": -0.01445,
+        "errorDeg": 0.00007,
+        "padOffsetMm": [
+          0.05344,
+          0.05336
+        ],
+        "normalN": [
+          2.94812,
+          2.71847
+        ],
+        "loadOffsetMm": [
+          0.05919,
+          1.87694
+        ]
+      },
+      "peakErrorDeg": 0.0005,
+      "maxPadOffsetMm": 0.05438,
+      "minNormalN": 2.69283,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        25,
+        0,
+        6
+      ],
+      "at720ms": {
+        "cubeDeg": 5.99346,
+        "jawDeg": 6.01252,
+        "errorDeg": 0.01906,
+        "padOffsetMm": [
+          0.07355,
+          0.05129
+        ],
+        "normalN": [
+          2.75153,
+          2.91336
+        ],
+        "loadOffsetMm": [
+          -1.29099,
+          -0.18366
+        ]
+      },
+      "peakErrorDeg": 0.01971,
+      "maxPadOffsetMm": 0.07477,
+      "minNormalN": 2.73485,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        25,
+        25,
+        -6
+      ],
+      "at720ms": {
+        "cubeDeg": -5.99048,
+        "jawDeg": -6.02209,
+        "errorDeg": 0.03161,
+        "padOffsetMm": [
+          0.07927,
+          0.1162
+        ],
+        "normalN": [
+          2.98973,
+          2.67698
+        ],
+        "loadOffsetMm": [
+          -0.29928,
+          2.41076
+        ]
+      },
+      "peakErrorDeg": 0.03316,
+      "maxPadOffsetMm": 0.11779,
+      "minNormalN": 2.60225,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        25,
+        25,
+        0
+      ],
+      "at720ms": {
+        "cubeDeg": -0.01077,
+        "jawDeg": -0.00597,
+        "errorDeg": 0.0048,
+        "padOffsetMm": [
+          0.05399,
+          0.04838
+        ],
+        "normalN": [
+          2.86726,
+          2.79863
+        ],
+        "loadOffsetMm": [
+          0.12351,
+          1.7318
+        ]
+      },
+      "peakErrorDeg": 0.00589,
+      "maxPadOffsetMm": 0.05437,
+      "minNormalN": 2.79082,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "grid",
+      "startMmDeg": [
+        25,
+        25,
+        6
+      ],
+      "at720ms": {
+        "cubeDeg": 6.00039,
+        "jawDeg": 6.00688,
+        "errorDeg": 0.00649,
+        "padOffsetMm": [
+          0.05342,
+          0.04584
+        ],
+        "normalN": [
+          2.79251,
+          2.87277
+        ],
+        "loadOffsetMm": [
+          -1.55982,
+          -0.03198
+        ]
+      },
+      "peakErrorDeg": 0.00703,
+      "maxPadOffsetMm": 0.0546,
+      "minNormalN": 2.78546,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 2,
+      "elapsedMs": 10182,
+      "restored": true
+    },
+    {
+      "mode": "filmed",
+      "startMmDeg": [
+        -25,
+        -25,
+        6
+      ],
+      "at720ms": {
+        "cubeDeg": 5.98782,
+        "jawDeg": 6.02207,
+        "errorDeg": 0.03424,
+        "padOffsetMm": [
+          0.18826,
+          0.14825
+        ],
+        "normalN": [
+          2.70178,
+          2.96261
+        ],
+        "loadOffsetMm": [
+          -0.84959,
+          -0.26967
+        ]
+      },
+      "peakErrorDeg": 0.03487,
+      "maxPadOffsetMm": 0.1896,
+      "minNormalN": 2.69538,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 10,
+      "elapsedMs": 66920,
+      "restored": true
+    },
+    {
+      "mode": "filmed",
+      "startMmDeg": [
+        25,
+        25,
+        -6
+      ],
+      "at720ms": {
+        "cubeDeg": -5.99048,
+        "jawDeg": -6.02209,
+        "errorDeg": 0.03161,
+        "padOffsetMm": [
+          0.07927,
+          0.1162
+        ],
+        "normalN": [
+          2.98973,
+          2.67698
+        ],
+        "loadOffsetMm": [
+          -0.29928,
+          2.41076
+        ]
+      },
+      "peakErrorDeg": 0.03316,
+      "maxPadOffsetMm": 0.11779,
+      "minNormalN": 2.60225,
+      "jointTargetLimitViolations": 0,
+      "aligned": true,
+      "turns": 10,
+      "elapsedMs": 66920,
+      "restored": true
+    }
+  ],
+  "controls": [
+    {
+      "mode": "masked",
+      "startMmDeg": [
+        -25,
+        -25,
+        6
+      ],
+      "at720ms": {
+        "cubeDeg": 5.90186,
+        "jawDeg": -0.00712,
+        "errorDeg": 5.90898,
+        "padOffsetMm": [
+          -3.32501,
+          3.71178
+        ],
+        "normalN": [
+          2.94626,
+          2.82914
+        ],
+        "loadOffsetMm": [
+          -8.43548,
+          8.59792
+        ]
+      },
+      "peakErrorDeg": 5.9144,
+      "maxPadOffsetMm": 3.71578,
+      "minNormalN": 2.82623,
+      "jointTargetLimitViolations": 0,
+      "aligned": false
+    },
+    {
+      "mode": "masked",
+      "startMmDeg": [
+        25,
+        25,
+        -6
+      ],
+      "at720ms": {
+        "cubeDeg": -5.95049,
+        "jawDeg": -0.00681,
+        "errorDeg": 5.94368,
+        "padOffsetMm": [
+          3.62193,
+          -3.45398
+        ],
+        "normalN": [
+          2.94096,
+          2.81568
+        ],
+        "loadOffsetMm": [
+          8.59782,
+          -8.56218
+        ]
+      },
+      "peakErrorDeg": 5.95154,
+      "maxPadOffsetMm": 3.62615,
+      "minNormalN": 2.80392,
+      "jointTargetLimitViolations": 0,
+      "aligned": false
+    }
+  ]
+}
